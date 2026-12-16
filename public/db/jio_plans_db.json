@@ -1,17 +1,89 @@
 {
   "plans": [
     {
-      "id": "jio_3599_365_1",
-      "name": "JUST ₹277/MO + BIG BENEFITS",
-      "price": 3599,
-      "validityDays": 365,
+      "id": "jio_448_84_1",
+      "name": "VOICE ONLY PLAN",
+      "price": 448,
+      "validityDays": 84,
       "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": 1000
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "TRAI Mandated Packs",
+      "description": "Jio TRAI Mandated Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_1748_336_2",
+      "name": "VOICE ONLY PLAN",
+      "price": 1748,
+      "validityDays": 336,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": 3600
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "TRAI Mandated Packs",
+      "description": "Jio TRAI Mandated Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_319_30_3",
+      "name": "Jio Popular Plans Plan",
+      "price": 319,
+      "validityDays": 30,
+      "isCalendarMonth": true,
       "dailyData": {
-        "amount": 2.5
+        "amount": 1.5
       },
-      "totalData": {
-        "amount": 912.5
-      },
+      "totalData": null,
       "voice": {
         "isUnlimited": true,
         "minutes": null
@@ -20,8 +92,8 @@
         "dailyLimit": 100,
         "totalCount": null
       },
-      "has5G": true,
-      "unlimited5G": true,
+      "has5G": false,
+      "unlimited5G": false,
       "ottSubscriptions": {
         "jioTV": true,
         "jioCloud": true
@@ -42,17 +114,266 @@
       "terms": ""
     },
     {
-      "id": "jio_349_28_2",
+      "id": "jio_339_30_4",
+      "name": "Jio Value Plan",
+      "price": 339,
+      "validityDays": 30,
+      "isCalendarMonth": true,
+      "dailyData": {
+        "amount": 1.5
+      },
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Value",
+      "description": "Jio Value",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_355_30_5",
       "name": "Jio Popular Plans Plan",
-      "price": 349,
+      "price": 355,
+      "validityDays": 30,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": {
+        "amount": 25.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_365_30_6",
+      "name": "Jio Value Plan",
+      "price": 365,
+      "validityDays": 30,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": {
+        "amount": 25.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Value",
+      "description": "Jio Value",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_197_30_7",
+      "name": "VOICE ONLY PLAN",
+      "price": 197,
+      "validityDays": 30,
+      "isCalendarMonth": true,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": 300
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "TRAI Mandated Packs",
+      "description": "Jio TRAI Mandated Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_196_30_8",
+      "name": "VOICE ONLY PLAN",
+      "price": 196,
+      "validityDays": 30,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": 300
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "TRAI Mandated Packs",
+      "description": "Jio TRAI Mandated Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_177_28_9",
+      "name": "VOICE ONLY PLAN",
+      "price": 177,
       "validityDays": 28,
       "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.0
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
       },
-      "totalData": {
-        "amount": 56.0
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": 300
       },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "TRAI Mandated Packs",
+      "description": "Jio TRAI Mandated Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_147_22_10",
+      "name": "VOICE ONLY PLAN",
+      "price": 147,
+      "validityDays": 22,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": 300
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "TRAI Mandated Packs",
+      "description": "Jio TRAI Mandated Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_399_28_11",
+      "name": "Jio Popular Plans Plan",
+      "price": 399,
+      "validityDays": 28,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
       "voice": {
         "isUnlimited": true,
         "minutes": null
@@ -64,6 +385,8 @@
       "has5G": true,
       "unlimited5G": true,
       "ottSubscriptions": {
+        "fancode": true,
+        "hotstar": true,
         "jioTV": true,
         "jioCloud": true
       },
@@ -83,8 +406,8 @@
       "terms": ""
     },
     {
-      "id": "jio_200_28_3",
-      "name": "FREE KUKU TV+ 15 OTT",
+      "id": "jio_200_28_12",
+      "name": "30GB + 15OTT + 100% CASHBACK",
       "price": 200,
       "validityDays": 28,
       "isCalendarMonth": false,
@@ -136,10 +459,92 @@
       "terms": ""
     },
     {
-      "id": "jio_399_28_4",
-      "name": "TRULY UNLIMITED DATA + OTTS",
-      "price": 399,
+      "id": "jio_349_28_13",
+      "name": "5G + AI + JIOHOTSTAR",
+      "price": 349,
       "validityDays": 28,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.0
+      },
+      "totalData": {
+        "amount": 56.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_3599_365_14",
+      "name": "JUST ₹276/MO + BIG BENEFITS",
+      "price": 3599,
+      "validityDays": 365,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.5
+      },
+      "totalData": {
+        "amount": 912.5
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_3999_365_15",
+      "name": "UNLIMITED DATA 4G+5G AND OTTS",
+      "price": 3999,
+      "validityDays": 365,
       "isCalendarMonth": false,
       "dailyData": null,
       "totalData": null,
@@ -155,10 +560,8 @@
       "unlimited5G": true,
       "ottSubscriptions": {
         "fancode": true,
-        "hotstar": true,
         "jioTV": true,
-        "jioCloud": true,
-        "jioGames": true
+        "jioCloud": true
       },
       "planType": {
         "isRecharge": true,
@@ -172,22 +575,12 @@
       },
       "category": "Popular Plans",
       "description": "Jio Popular Plans",
-      "benefits": [
-        "JioGames Mobile",
-        "JioHotstar Mobile+ Hollywood",
-        "FanCode (via JioTV)",
-        "Justdial Lite",
-        "Hyperlocal coupons",
-        "Digital Diary",
-        "JioAICloud: 50 GB free storage",
-        "Free 12-month Canva Pro worth ₹4000",
-        "₹100 in JioMart Wallet"
-      ],
-      "terms": "Unlimited 4G and 5G data with no FUP specified by Jio. Unlimited 5G for eligible subscribers."
+      "benefits": [],
+      "terms": ""
     },
     {
-      "id": "jio_899_90_5",
-      "name": "5G + AI + JIOHOTSTAR",
+      "id": "jio_899_90_16",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
       "price": 899,
       "validityDays": 90,
       "isCalendarMonth": false,
@@ -227,42 +620,8 @@
       "terms": ""
     },
     {
-      "id": "jio_1000_365_6",
-      "name": "JIOSHIELD+CANVA PRO+5G @₹83/MONTH",
-      "price": 1000,
-      "validityDays": 365,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": null,
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": null,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {},
-      "planType": {
-        "isRecharge": false,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": true
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_55_3_7",
-      "name": "3 GB DATA + 1000 TV CHANNELS",
+      "id": "jio_55_3_17",
+      "name": "3GB + 1000 LIVE TV CHANNELS",
       "price": 55,
       "validityDays": 3,
       "isCalendarMonth": false,
@@ -297,7 +656,7 @@
       "terms": ""
     },
     {
-      "id": "jio_111_28_8",
+      "id": "jio_111_28_18",
       "name": "FLEXI YOUTH AND GAMING PACK",
       "price": 111,
       "validityDays": 28,
@@ -333,166 +692,7 @@
       "terms": ""
     },
     {
-      "id": "jio_459_28_9",
-      "name": "YOUTH & GAMING PLAN",
-      "price": 459,
-      "validityDays": 28,
-      "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.0
-      },
-      "totalData": {
-        "amount": 61.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": true,
-      "unlimited5G": true,
-      "ottSubscriptions": {
-        "fancode": true,
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_149_30_10",
-      "name": "JIOHOTSTAR DATA PACK",
-      "price": 149,
-      "validityDays": 30,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 10.0
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": null,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "hotstar": true
-      },
-      "planType": {
-        "isRecharge": false,
-        "isDataPack": true,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_999_98_11",
-      "name": "5G + AI + JIOHOTSTAR",
-      "price": 999,
-      "validityDays": 98,
-      "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.0
-      },
-      "totalData": {
-        "amount": 196.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": true,
-      "unlimited5G": true,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_77_5_12",
-      "name": "SONY LIV DATA PACK",
-      "price": 77,
-      "validityDays": 5,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 3.0
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": null,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "sonyLIV": true
-      },
-      "planType": {
-        "isRecharge": false,
-        "isDataPack": true,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_500_28_13",
+      "id": "jio_500_28_19",
       "name": "MEGA CONTENT PLAN",
       "price": 500,
       "validityDays": 28,
@@ -548,8 +748,49 @@
       "terms": ""
     },
     {
-      "id": "jio_450_36_14",
-      "name": "5G + AI + JIOHOTSTAR",
+      "id": "jio_999_98_20",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
+      "price": 999,
+      "validityDays": 98,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.0
+      },
+      "totalData": {
+        "amount": 196.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_450_36_21",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
       "price": 450,
       "validityDays": 36,
       "isCalendarMonth": false,
@@ -589,35 +830,31 @@
       "terms": ""
     },
     {
-      "id": "jio_1029_84_15",
-      "name": "AMAZON PRIME INCLUDED",
-      "price": 1029,
-      "validityDays": 84,
+      "id": "jio_149_30_22",
+      "name": "JIOHOTSTAR DATA PACK",
+      "price": 149,
+      "validityDays": 30,
       "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.0
-      },
+      "dailyData": null,
       "totalData": {
-        "amount": 168.0
+        "amount": 10.0
       },
       "voice": {
-        "isUnlimited": true,
+        "isUnlimited": false,
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 100,
+        "dailyLimit": null,
         "totalCount": null
       },
-      "has5G": true,
-      "unlimited5G": true,
+      "has5G": false,
+      "unlimited5G": false,
       "ottSubscriptions": {
-        "amazonPrime": true,
-        "jioTV": true,
-        "jioCloud": true
+        "hotstar": true
       },
       "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
+        "isRecharge": false,
+        "isDataPack": true,
         "isJioPhone": false,
         "isJioPhonePrima": false,
         "isJioPhoneDataAddon": false,
@@ -631,113 +868,27 @@
       "terms": ""
     },
     {
-      "id": "jio_198_14_16",
-      "name": "Jio Popular Plans Plan",
-      "price": 198,
-      "validityDays": 14,
-      "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.0
-      },
-      "totalData": {
-        "amount": 28.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": true,
-      "unlimited5G": true,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_3999_365_17",
-      "name": "UNLIMITED DATA 4G+5G AND OTTS",
-      "price": 3999,
-      "validityDays": 365,
+      "id": "jio_50_28_23",
+      "name": "UNLIMITED NIGHT DATA",
+      "price": 50,
+      "validityDays": 28,
       "isCalendarMonth": false,
       "dailyData": null,
       "totalData": null,
       "voice": {
-        "isUnlimited": true,
+        "isUnlimited": false,
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 100,
+        "dailyLimit": null,
         "totalCount": null
       },
       "has5G": true,
       "unlimited5G": true,
-      "ottSubscriptions": {
-        "fancode": true,
-        "jioTV": true,
-        "jioCloud": true
-      },
+      "ottSubscriptions": {},
       "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": "Unlimited 4G and 5G data with no FUP specified by Jio. Unlimited 5G for eligible subscribers."
-    },
-    {
-      "id": "jio_2025_200_18",
-      "name": "5G + AI + MOVIES + HOLLYWOOD",
-      "price": 2025,
-      "validityDays": 200,
-      "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.5
-      },
-      "totalData": {
-        "amount": 500.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": true,
-      "unlimited5G": true,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
+        "isRecharge": false,
+        "isDataPack": true,
         "isJioPhone": false,
         "isJioPhonePrima": false,
         "isJioPhoneDataAddon": false,
@@ -751,7 +902,7 @@
       "terms": ""
     },
     {
-      "id": "jio_1299_84_19",
+      "id": "jio_1299_84_24",
       "name": "NETFLIX INCLUDED",
       "price": 1299,
       "validityDays": 84,
@@ -793,7 +944,7 @@
       "terms": ""
     },
     {
-      "id": "jio_1049_84_20",
+      "id": "jio_1049_84_25",
       "name": "SONYLIV + ZEE5 INCLUDED",
       "price": 1049,
       "validityDays": 84,
@@ -836,7 +987,49 @@
       "terms": ""
     },
     {
-      "id": "jio_1028_84_21",
+      "id": "jio_1029_84_26",
+      "name": "AMAZON PRIME INCLUDED",
+      "price": 1029,
+      "validityDays": 84,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.0
+      },
+      "totalData": {
+        "amount": 168.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "amazonPrime": true,
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_1028_84_27",
       "name": "₹50 CASHBACK + SWIGGY ONE",
       "price": 1028,
       "validityDays": 84,
@@ -877,7 +1070,7 @@
       "terms": ""
     },
     {
-      "id": "jio_949_84_22",
+      "id": "jio_949_84_28",
       "name": "JIOHOTSTAR MOBILE INCLUDED",
       "price": 949,
       "validityDays": 84,
@@ -919,8 +1112,8 @@
       "terms": ""
     },
     {
-      "id": "jio_859_84_23",
-      "name": "5G + AI + JIOHOTSTAR",
+      "id": "jio_859_84_29",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
       "price": 859,
       "validityDays": 84,
       "isCalendarMonth": false,
@@ -960,8 +1153,8 @@
       "terms": ""
     },
     {
-      "id": "jio_749_72_24",
-      "name": "5G + AI + JIOHOTSTAR",
+      "id": "jio_749_72_30",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
       "price": 749,
       "validityDays": 72,
       "isCalendarMonth": false,
@@ -1001,8 +1194,8 @@
       "terms": ""
     },
     {
-      "id": "jio_719_70_25",
-      "name": "5G + AI + JIOHOTSTAR",
+      "id": "jio_719_70_31",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
       "price": 719,
       "validityDays": 70,
       "isCalendarMonth": false,
@@ -1042,8 +1235,8 @@
       "terms": ""
     },
     {
-      "id": "jio_629_56_26",
-      "name": "5G + AI + JIOHOTSTAR",
+      "id": "jio_629_56_32",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
       "price": 629,
       "validityDays": 56,
       "isCalendarMonth": false,
@@ -1083,7 +1276,49 @@
       "terms": ""
     },
     {
-      "id": "jio_445_28_27",
+      "id": "jio_459_28_33",
+      "name": "YOUTH & GAMING PLAN",
+      "price": 459,
+      "validityDays": 28,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.0
+      },
+      "totalData": {
+        "amount": 61.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "fancode": true,
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_445_28_34",
       "name": "10 OTTS INCLUDED",
       "price": 445,
       "validityDays": 28,
@@ -1134,7 +1369,89 @@
       "terms": ""
     },
     {
-      "id": "jio_889_84_28",
+      "id": "jio_10000_1095_35",
+      "name": "3 YEAR UNLIMITED PLAN",
+      "price": 10000,
+      "validityDays": 1095,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.5
+      },
+      "totalData": {
+        "amount": 2737.5
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_2025_200_36",
+      "name": "FREE JIOHOTSTAR + CANVA PRO LITE",
+      "price": 2025,
+      "validityDays": 200,
+      "isCalendarMonth": false,
+      "dailyData": {
+        "amount": 2.5
+      },
+      "totalData": {
+        "amount": 500.0
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {
+        "jioTV": true,
+        "jioCloud": true
+      },
+      "planType": {
+        "isRecharge": true,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Popular Plans",
+      "description": "Jio Popular Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_889_84_37",
       "name": "JIOSAAVN PRO INCLUDED",
       "price": 889,
       "validityDays": 84,
@@ -1176,7 +1493,7 @@
       "terms": ""
     },
     {
-      "id": "jio_666_70_29",
+      "id": "jio_666_70_38",
       "name": "Jio Popular Plans Plan",
       "price": 666,
       "validityDays": 70,
@@ -1217,7 +1534,7 @@
       "terms": ""
     },
     {
-      "id": "jio_579_56_30",
+      "id": "jio_579_56_39",
       "name": "Jio Popular Plans Plan",
       "price": 579,
       "validityDays": 56,
@@ -1258,7 +1575,7 @@
       "terms": ""
     },
     {
-      "id": "jio_329_28_31",
+      "id": "jio_329_28_40",
       "name": "JIOSAAVN PRO INCLUDED",
       "price": 329,
       "validityDays": 28,
@@ -1300,46 +1617,7 @@
       "terms": ""
     },
     {
-      "id": "jio_319_30_32",
-      "name": "Jio Popular Plans Plan",
-      "price": 319,
-      "validityDays": 30,
-      "isCalendarMonth": true,
-      "dailyData": {
-        "amount": 1.5
-      },
-      "totalData": null,
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_299_28_33",
+      "id": "jio_299_28_41",
       "name": "Jio Popular Plans Plan",
       "price": 299,
       "validityDays": 28,
@@ -1380,7 +1658,7 @@
       "terms": ""
     },
     {
-      "id": "jio_239_22_34",
+      "id": "jio_239_22_42",
       "name": "Jio Popular Plans Plan",
       "price": 239,
       "validityDays": 22,
@@ -1421,7 +1699,7 @@
       "terms": ""
     },
     {
-      "id": "jio_1799_84_35",
+      "id": "jio_1799_84_43",
       "name": "NETFLIX INCLUDED",
       "price": 1799,
       "validityDays": 84,
@@ -1463,7 +1741,7 @@
       "terms": ""
     },
     {
-      "id": "jio_1199_84_36",
+      "id": "jio_1199_84_44",
       "name": "5G + AI + MOVIES + HOLLYWOOD",
       "price": 1199,
       "validityDays": 84,
@@ -1504,7 +1782,7 @@
       "terms": ""
     },
     {
-      "id": "jio_449_28_37",
+      "id": "jio_449_28_45",
       "name": "5G + AI + MOVIES + HOLLYWOOD",
       "price": 449,
       "validityDays": 28,
@@ -1545,46 +1823,7 @@
       "terms": ""
     },
     {
-      "id": "jio_355_30_38",
-      "name": "Jio Popular Plans Plan",
-      "price": 355,
-      "validityDays": 30,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 25.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Popular Plans",
-      "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_545_28_39",
+      "id": "jio_545_28_46",
       "name": "CRICKET 26 +1000 AAA GAMES",
       "price": 545,
       "validityDays": 28,
@@ -1626,7 +1865,7 @@
       "terms": ""
     },
     {
-      "id": "jio_495_28_40",
+      "id": "jio_495_28_47",
       "name": "CRICKET 26 +1000 AAA GAMES",
       "price": 495,
       "validityDays": 28,
@@ -1668,7 +1907,7 @@
       "terms": ""
     },
     {
-      "id": "jio_48_3_41",
+      "id": "jio_48_3_48",
       "name": "CRICKET 26 +1000 AAA GAMES",
       "price": 48,
       "validityDays": 3,
@@ -1704,7 +1943,7 @@
       "terms": ""
     },
     {
-      "id": "jio_298_28_42",
+      "id": "jio_298_28_49",
       "name": "CRICKET 26 +1000 AAA GAMES",
       "price": 298,
       "validityDays": 28,
@@ -1740,7 +1979,7 @@
       "terms": ""
     },
     {
-      "id": "jio_98_7_43",
+      "id": "jio_98_7_50",
       "name": "CRICKET 26 +1000 AAA GAMES",
       "price": 98,
       "validityDays": 7,
@@ -1776,7 +2015,7 @@
       "terms": ""
     },
     {
-      "id": "jio_550_84_44",
+      "id": "jio_550_84_51",
       "name": "3M OTT PASS – 15 OTTS+1000 TV CHANNELS",
       "price": 550,
       "validityDays": 84,
@@ -1829,7 +2068,41 @@
       "terms": ""
     },
     {
-      "id": "jio_2000_365_45",
+      "id": "jio_1000_365_52",
+      "name": "JIOSHIELD+CANVA PRO+5G @₹83/MONTH",
+      "price": 1000,
+      "validityDays": 365,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": false,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": true
+      },
+      "category": "Entertainment Plans",
+      "description": "Jio Entertainment Plans",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_2000_365_53",
       "name": "12M OTT PASS – 15 OTTS+1000 TV CHANNELS",
       "price": 2000,
       "validityDays": 365,
@@ -1882,7 +2155,7 @@
       "terms": ""
     },
     {
-      "id": "jio_175_28_46",
+      "id": "jio_175_28_54",
       "name": "DATA ONLY PACK + 10 OTT",
       "price": 175,
       "validityDays": 28,
@@ -1929,7 +2202,7 @@
       "terms": ""
     },
     {
-      "id": "jio_195_30_47",
+      "id": "jio_195_30_55",
       "name": "JIOHOTSTAR DATA PACK",
       "price": 195,
       "validityDays": 30,
@@ -1967,7 +2240,7 @@
       "terms": ""
     },
     {
-      "id": "jio_100_30_48",
+      "id": "jio_100_30_56",
       "name": "JIOHOTSTAR DATA PACK",
       "price": 100,
       "validityDays": 30,
@@ -2005,7 +2278,7 @@
       "terms": ""
     },
     {
-      "id": "jio_79_30_49",
+      "id": "jio_79_30_57",
       "name": "JIOHOTSTAR DATA PACK",
       "price": 79,
       "validityDays": 30,
@@ -2043,7 +2316,113 @@
       "terms": ""
     },
     {
-      "id": "jio_103_28_50",
+      "id": "jio_15_1_58",
+      "name": "1 DAY OF UNLIMITED 5G",
+      "price": 15,
+      "validityDays": 1,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": true,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Data Packs",
+      "description": "Jio Data Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_25_2_59",
+      "name": "2 DAYS OF UNLIMITED 5G",
+      "price": 25,
+      "validityDays": 2,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": null,
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": true,
+      "unlimited5G": true,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": true,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Data Packs",
+      "description": "Jio Data Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_77_5_60",
+      "name": "SONY LIV DATA PACK",
+      "price": 77,
+      "validityDays": 5,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": {
+        "amount": 3.0
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {
+        "sonyLIV": true
+      },
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": true,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Data Packs",
+      "description": "Jio Data Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_103_28_61",
       "name": "FLEXI OTT PACK",
       "price": 103,
       "validityDays": 28,
@@ -2079,7 +2458,79 @@
       "terms": ""
     },
     {
-      "id": "jio_39_3_51",
+      "id": "jio_69_7_62",
+      "name": "DATA ONLY PACK",
+      "price": 69,
+      "validityDays": 7,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": {
+        "amount": 6.0
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": true,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Data Packs",
+      "description": "Jio Data Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_49_1_63",
+      "name": "UNLIMITED DATA PACK",
+      "price": 49,
+      "validityDays": 1,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": {
+        "amount": 25.0
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": true,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Data Packs",
+      "description": "Jio Data Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_39_3_64",
       "name": "DATA ONLY PACK",
       "price": 39,
       "validityDays": 3,
@@ -2117,115 +2568,7 @@
       "terms": ""
     },
     {
-      "id": "jio_49_1_52",
-      "name": "UNLIMITED DATA PACK",
-      "price": 49,
-      "validityDays": 1,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 25.0
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": null,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {},
-      "planType": {
-        "isRecharge": false,
-        "isDataPack": true,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Data Packs",
-      "description": "Jio Data Packs",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_69_7_53",
-      "name": "DATA ONLY PACK",
-      "price": 69,
-      "validityDays": 7,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 6.0
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": null,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {},
-      "planType": {
-        "isRecharge": false,
-        "isDataPack": true,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Data Packs",
-      "description": "Jio Data Packs",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_139_7_54",
-      "name": "DATA ONLY PACK",
-      "price": 139,
-      "validityDays": 7,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 12.0
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": null,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {},
-      "planType": {
-        "isRecharge": false,
-        "isDataPack": true,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Data Packs",
-      "description": "Jio Data Packs",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_29_2_55",
+      "id": "jio_29_2_65",
       "name": "DATA ONLY PACK",
       "price": 29,
       "validityDays": 2,
@@ -2261,7 +2604,7 @@
       "terms": ""
     },
     {
-      "id": "jio_19_1_56",
+      "id": "jio_19_1_66",
       "name": "DATA ONLY PACK",
       "price": 19,
       "validityDays": 1,
@@ -2297,7 +2640,7 @@
       "terms": ""
     },
     {
-      "id": "jio_11_0_57",
+      "id": "jio_11_0_67",
       "name": "DATA ONLY PACK",
       "price": 11,
       "validityDays": 0,
@@ -2333,7 +2676,43 @@
       "terms": ""
     },
     {
-      "id": "jio_219_30_58",
+      "id": "jio_139_7_68",
+      "name": "DATA ONLY PACK",
+      "price": 139,
+      "validityDays": 7,
+      "isCalendarMonth": false,
+      "dailyData": null,
+      "totalData": {
+        "amount": 12.0
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalCount": null
+      },
+      "has5G": false,
+      "unlimited5G": false,
+      "ottSubscriptions": {},
+      "planType": {
+        "isRecharge": false,
+        "isDataPack": true,
+        "isJioPhone": false,
+        "isJioPhonePrima": false,
+        "isJioPhoneDataAddon": false,
+        "isJioBharatPhone": false,
+        "isGaming": false,
+        "isAddOn": false
+      },
+      "category": "Data Packs",
+      "description": "Jio Data Packs",
+      "benefits": [],
+      "terms": ""
+    },
+    {
+      "id": "jio_219_30_69",
       "name": "DATA ONLY PACK",
       "price": 219,
       "validityDays": 30,
@@ -2369,7 +2748,7 @@
       "terms": ""
     },
     {
-      "id": "jio_289_30_59",
+      "id": "jio_289_30_70",
       "name": "DATA ONLY PACK",
       "price": 289,
       "validityDays": 30,
@@ -2405,7 +2784,7 @@
       "terms": ""
     },
     {
-      "id": "jio_359_30_60",
+      "id": "jio_359_30_71",
       "name": "DATA ONLY PACK",
       "price": 359,
       "validityDays": 30,
@@ -2441,7 +2820,7 @@
       "terms": ""
     },
     {
-      "id": "jio_182_28_61",
+      "id": "jio_182_28_72",
       "name": "Jio 4G Feature Phone Addon Plan",
       "price": 182,
       "validityDays": 28,
@@ -2479,7 +2858,7 @@
       "terms": ""
     },
     {
-      "id": "jio_122_28_62",
+      "id": "jio_122_28_73",
       "name": "Jio 4G Feature Phone Addon Plan",
       "price": 122,
       "validityDays": 28,
@@ -2517,7 +2896,7 @@
       "terms": ""
     },
     {
-      "id": "jio_86_28_63",
+      "id": "jio_86_28_74",
       "name": "Jio 4G Feature Phone Addon Plan",
       "price": 86,
       "validityDays": 28,
@@ -2555,7 +2934,7 @@
       "terms": ""
     },
     {
-      "id": "jio_62_28_64",
+      "id": "jio_62_28_75",
       "name": "Jio 4G Feature Phone Addon Plan",
       "price": 62,
       "validityDays": 28,
@@ -2591,7 +2970,7 @@
       "terms": ""
     },
     {
-      "id": "jio_26_28_65",
+      "id": "jio_26_28_76",
       "name": "Jio 4G Feature Phone Addon Plan",
       "price": 26,
       "validityDays": 28,
@@ -2627,7 +3006,7 @@
       "terms": ""
     },
     {
-      "id": "jio_1234_336_66",
+      "id": "jio_1234_336_77",
       "name": "Jio 4G Feature Phone Plan Plan",
       "price": 1234,
       "validityDays": 336,
@@ -2643,8 +3022,8 @@
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 300,
-        "totalCount": null
+        "dailyLimit": null,
+        "totalCount": 300
       },
       "has5G": false,
       "unlimited5G": false,
@@ -2668,7 +3047,7 @@
       "terms": ""
     },
     {
-      "id": "jio_369_84_67",
+      "id": "jio_369_84_78",
       "name": "Jio 4G Feature Phone Plan Plan",
       "price": 369,
       "validityDays": 84,
@@ -2684,8 +3063,8 @@
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 300,
-        "totalCount": null
+        "dailyLimit": null,
+        "totalCount": 300
       },
       "has5G": false,
       "unlimited5G": false,
@@ -2709,7 +3088,7 @@
       "terms": ""
     },
     {
-      "id": "jio_234_56_68",
+      "id": "jio_234_56_79",
       "name": "Jio 4G Feature Phone Plan Plan",
       "price": 234,
       "validityDays": 56,
@@ -2725,8 +3104,8 @@
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 300,
-        "totalCount": null
+        "dailyLimit": null,
+        "totalCount": 300
       },
       "has5G": false,
       "unlimited5G": false,
@@ -2750,7 +3129,7 @@
       "terms": ""
     },
     {
-      "id": "jio_123_28_69",
+      "id": "jio_123_28_80",
       "name": "Jio 4G Feature Phone Plan Plan",
       "price": 123,
       "validityDays": 28,
@@ -2766,8 +3145,8 @@
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 300,
-        "totalCount": null
+        "dailyLimit": null,
+        "totalCount": 300
       },
       "has5G": false,
       "unlimited5G": false,
@@ -2791,81 +3170,7 @@
       "terms": ""
     },
     {
-      "id": "jio_1748_336_70",
-      "name": "VOICE ONLY PLAN",
-      "price": 1748,
-      "validityDays": 336,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": null,
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 3600,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Value",
-      "description": "Jio Value",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_448_84_71",
-      "name": "VOICE ONLY PLAN",
-      "price": 448,
-      "validityDays": 84,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": null,
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 1000,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Value",
-      "description": "Jio Value",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_799_84_72",
+      "id": "jio_799_84_81",
       "name": "Jio Value Plan",
       "price": 799,
       "validityDays": 84,
@@ -2906,7 +3211,7 @@
       "terms": ""
     },
     {
-      "id": "jio_189_28_73",
+      "id": "jio_189_28_82",
       "name": "Jio Value Plan",
       "price": 189,
       "validityDays": 28,
@@ -2920,8 +3225,8 @@
         "minutes": null
       },
       "sms": {
-        "dailyLimit": 300,
-        "totalCount": null
+        "dailyLimit": null,
+        "totalCount": 300
       },
       "has5G": false,
       "unlimited5G": false,
@@ -2945,129 +3250,10 @@
       "terms": ""
     },
     {
-      "id": "jio_339_30_74",
-      "name": "Jio Value Plan",
-      "price": 339,
-      "validityDays": 30,
-      "isCalendarMonth": true,
-      "dailyData": {
-        "amount": 1.5
-      },
-      "totalData": null,
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Value",
-      "description": "Jio Value",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_365_30_75",
-      "name": "Jio Value Plan",
-      "price": 365,
-      "validityDays": 30,
-      "isCalendarMonth": false,
-      "dailyData": null,
-      "totalData": {
-        "amount": 25.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Value",
-      "description": "Jio Value",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_199_18_76",
-      "name": "Jio Value Plan",
-      "price": 199,
-      "validityDays": 18,
-      "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 1.5
-      },
-      "totalData": {
-        "amount": 27.0
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null
-      },
-      "sms": {
-        "dailyLimit": 100,
-        "totalCount": null
-      },
-      "has5G": false,
-      "unlimited5G": false,
-      "ottSubscriptions": {
-        "jioTV": true,
-        "jioCloud": true
-      },
-      "planType": {
-        "isRecharge": true,
-        "isDataPack": false,
-        "isJioPhone": false,
-        "isJioPhonePrima": false,
-        "isJioPhoneDataAddon": false,
-        "isJioBharatPhone": false,
-        "isGaming": false,
-        "isAddOn": false
-      },
-      "category": "Value",
-      "description": "Jio Value",
-      "benefits": [],
-      "terms": ""
-    },
-    {
-      "id": "jio_300_330_77",
+      "id": "jio_300_262_83",
       "name": "JIO PRIME",
       "price": 300,
-      "validityDays": 330,
+      "validityDays": 262,
       "isCalendarMonth": false,
       "dailyData": null,
       "totalData": null,

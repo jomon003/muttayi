@@ -108,6 +108,60 @@
     ]
   },
   {
+    "planId": "airtel_29_30",
+    "price": 29,
+    "category": "Data",
+    "validity": {
+      "days": 30,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": 0.4883,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": false,
+      "coverage": []
+    },
+    "sms": {
+      "perDay": null,
+      "total": null
+    },
+    "isAddOn": true,
+    "ott": {
+      "isIncluded": false,
+      "services": []
+    },
+    "fiveG": false,
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
     "planId": "airtel_33_1",
     "price": 33,
     "category": "Data",
@@ -521,6 +575,103 @@
     ]
   },
   {
+    "planId": "airtel_185_28",
+    "price": 185,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD",
+        "roaming"
+      ]
+    },
+    "sms": {
+      "perDay": null,
+      "total": 300
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "planId": "airtel_185_28_2",
+    "price": 185,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD"
+      ]
+    },
+    "sms": {
+      "perDay": null,
+      "total": 300
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "JK"
+    ]
+  },
+  {
     "planId": "airtel_199_28",
     "price": 199,
     "category": "Truly Unlimited",
@@ -679,6 +830,200 @@
       "UE",
       "UW",
       "WB"
+    ]
+  },
+  {
+    "planId": "airtel_203_30",
+    "price": 203,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 30,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD",
+        "roaming"
+      ]
+    },
+    "sms": {
+      "perDay": null,
+      "total": 300
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "planId": "airtel_203_30_2",
+    "price": 203,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 30,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD"
+      ]
+    },
+    "sms": {
+      "perDay": null,
+      "total": 300
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "JK"
+    ]
+  },
+  {
+    "planId": "airtel_206_28",
+    "price": 206,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD",
+        "roaming"
+      ]
+    },
+    "sms": {
+      "perDay": null,
+      "total": 300
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "planId": "airtel_206_28_2",
+    "price": 206,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": false,
+      "isPerDay": false,
+      "perDayData": null,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD"
+      ]
+    },
+    "sms": {
+      "perDay": null,
+      "total": 300
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "JK"
     ]
   },
   {
@@ -883,17 +1228,17 @@
     ]
   },
   {
-    "planId": "airtel_348_21",
-    "price": 348,
+    "planId": "airtel_299_28",
+    "price": 299,
     "category": "Truly Unlimited",
     "validity": {
-      "days": 21,
+      "days": 28,
       "unit": "Calendar Day(s)"
     },
     "data": {
       "isUnlimited": true,
       "isPerDay": true,
-      "perDayData": 1.5,
+      "perDayData": 1.0,
       "totalData": null,
       "unit": "GB"
     },
@@ -907,7 +1252,7 @@
     },
     "sms": {
       "perDay": 100,
-      "total": 2100
+      "total": 2800
     },
     "isAddOn": false,
     "ott": {
@@ -916,21 +1261,164 @@
         "Hellotunes"
       ]
     },
-    "fiveG": true,
+    "fiveG": false,
     "available_circles": [
+      "AP",
+      "AS",
       "BH",
+      "DL",
       "GJ",
+      "HP",
       "HR",
+      "KA",
       "KL",
       "KO",
       "MH",
       "MP",
       "MU",
+      "NE",
       "OD",
       "PB",
+      "RJ",
+      "TN",
       "UE",
       "UW",
       "WB"
+    ]
+  },
+  {
+    "planId": "airtel_299_28_2",
+    "price": 299,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": true,
+      "isPerDay": true,
+      "perDayData": 1.0,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD"
+      ]
+    },
+    "sms": {
+      "perDay": 100,
+      "total": 2800
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "JK"
+    ]
+  },
+  {
+    "planId": "airtel_348_28",
+    "price": 348,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": true,
+      "isPerDay": true,
+      "perDayData": 2.0,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD",
+        "roaming"
+      ]
+    },
+    "sms": {
+      "perDay": 100,
+      "total": 2800
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "planId": "airtel_348_28_2",
+    "price": 348,
+    "category": "Truly Unlimited",
+    "validity": {
+      "days": 28,
+      "unit": "Calendar Day(s)"
+    },
+    "data": {
+      "isUnlimited": true,
+      "isPerDay": true,
+      "perDayData": 2.0,
+      "totalData": null,
+      "unit": "GB"
+    },
+    "voice": {
+      "isUnlimited": true,
+      "coverage": [
+        "local",
+        "STD"
+      ]
+    },
+    "sms": {
+      "perDay": 100,
+      "total": 2800
+    },
+    "isAddOn": false,
+    "ott": {
+      "isIncluded": true,
+      "services": [
+        "Hellotunes"
+      ]
+    },
+    "fiveG": false,
+    "available_circles": [
+      "JK"
     ]
   },
   {
@@ -1288,52 +1776,6 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 2.5,
-      "totalData": null,
-      "unit": "GB"
-    },
-    "voice": {
-      "isUnlimited": true,
-      "coverage": [
-        "local",
-        "STD",
-        "roaming"
-      ]
-    },
-    "sms": {
-      "perDay": 100,
-      "total": 2800
-    },
-    "isAddOn": false,
-    "ott": {
-      "isIncluded": true,
-      "services": [
-        "Hellotunes"
-      ]
-    },
-    "fiveG": true,
-    "available_circles": [
-      "AP",
-      "AS",
-      "DL",
-      "HP",
-      "KA",
-      "NE",
-      "RJ",
-      "TN"
-    ]
-  },
-  {
-    "planId": "airtel_399_28_2",
-    "price": 399,
-    "category": "Truly Unlimited",
-    "validity": {
-      "days": 28,
-      "unit": "Calendar Day(s)"
-    },
-    "data": {
-      "isUnlimited": true,
       "isPerDay": false,
       "perDayData": null,
       "totalData": null,
@@ -1360,23 +1802,31 @@
     },
     "fiveG": true,
     "available_circles": [
+      "AP",
+      "AS",
       "BH",
+      "DL",
       "GJ",
+      "HP",
       "HR",
+      "KA",
       "KL",
       "KO",
       "MH",
       "MP",
       "MU",
+      "NE",
       "OD",
       "PB",
+      "RJ",
+      "TN",
       "UE",
       "UW",
       "WB"
     ]
   },
   {
-    "planId": "airtel_399_28_3",
+    "planId": "airtel_399_28_2",
     "price": 399,
     "category": "Truly Unlimited",
     "validity": {
@@ -1385,8 +1835,8 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 2.5,
+      "isPerDay": false,
+      "perDayData": null,
       "totalData": null,
       "unit": "GB"
     },
@@ -1524,54 +1974,6 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 4.0,
-      "totalData": null,
-      "unit": "GB"
-    },
-    "voice": {
-      "isUnlimited": true,
-      "coverage": [
-        "local",
-        "STD",
-        "roaming"
-      ]
-    },
-    "sms": {
-      "perDay": 100,
-      "total": 2800
-    },
-    "isAddOn": false,
-    "ott": {
-      "isIncluded": true,
-      "services": [
-        "Sony LIV",
-        "Airtel Xstream Play",
-        "Hellotunes"
-      ]
-    },
-    "fiveG": true,
-    "available_circles": [
-      "AP",
-      "AS",
-      "DL",
-      "HP",
-      "KA",
-      "NE",
-      "RJ",
-      "TN"
-    ]
-  },
-  {
-    "planId": "airtel_449_28_2",
-    "price": 449,
-    "category": "Truly Unlimited",
-    "validity": {
-      "days": 28,
-      "unit": "Calendar Day(s)"
-    },
-    "data": {
-      "isUnlimited": true,
       "isPerDay": false,
       "perDayData": null,
       "totalData": null,
@@ -1600,23 +2002,31 @@
     },
     "fiveG": true,
     "available_circles": [
+      "AP",
+      "AS",
       "BH",
+      "DL",
       "GJ",
+      "HP",
       "HR",
+      "KA",
       "KL",
       "KO",
       "MH",
       "MP",
       "MU",
+      "NE",
       "OD",
       "PB",
+      "RJ",
+      "TN",
       "UE",
       "UW",
       "WB"
     ]
   },
   {
-    "planId": "airtel_449_28_3",
+    "planId": "airtel_449_28_2",
     "price": 449,
     "category": "Truly Unlimited",
     "validity": {
@@ -1625,8 +2035,8 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 4.0,
+      "isPerDay": false,
+      "perDayData": null,
       "totalData": null,
       "unit": "GB"
     },
@@ -2560,52 +2970,6 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 3.0,
-      "totalData": null,
-      "unit": "GB"
-    },
-    "voice": {
-      "isUnlimited": true,
-      "coverage": [
-        "local",
-        "STD",
-        "roaming"
-      ]
-    },
-    "sms": {
-      "perDay": 100,
-      "total": 8400
-    },
-    "isAddOn": false,
-    "ott": {
-      "isIncluded": true,
-      "services": [
-        "Hellotunes"
-      ]
-    },
-    "fiveG": true,
-    "available_circles": [
-      "AP",
-      "AS",
-      "DL",
-      "HP",
-      "KA",
-      "NE",
-      "RJ",
-      "TN"
-    ]
-  },
-  {
-    "planId": "airtel_1099_84_2",
-    "price": 1099,
-    "category": "Truly Unlimited",
-    "validity": {
-      "days": 84,
-      "unit": "Calendar Day(s)"
-    },
-    "data": {
-      "isUnlimited": true,
       "isPerDay": false,
       "perDayData": null,
       "totalData": null,
@@ -2632,23 +2996,31 @@
     },
     "fiveG": true,
     "available_circles": [
+      "AP",
+      "AS",
       "BH",
+      "DL",
       "GJ",
+      "HP",
       "HR",
+      "KA",
       "KL",
       "KO",
       "MH",
       "MP",
       "MU",
+      "NE",
       "OD",
       "PB",
+      "RJ",
+      "TN",
       "UE",
       "UW",
       "WB"
     ]
   },
   {
-    "planId": "airtel_1099_84_3",
+    "planId": "airtel_1099_84_2",
     "price": 1099,
     "category": "Truly Unlimited",
     "validity": {
@@ -2657,8 +3029,8 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 3.0,
+      "isPerDay": false,
+      "perDayData": null,
       "totalData": null,
       "unit": "GB"
     },
@@ -3301,52 +3673,6 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 2.5,
-      "totalData": null,
-      "unit": "GB"
-    },
-    "voice": {
-      "isUnlimited": true,
-      "coverage": [
-        "local",
-        "STD",
-        "roaming"
-      ]
-    },
-    "sms": {
-      "perDay": 100,
-      "total": 36500
-    },
-    "isAddOn": false,
-    "ott": {
-      "isIncluded": true,
-      "services": [
-        "Hellotunes"
-      ]
-    },
-    "fiveG": true,
-    "available_circles": [
-      "AP",
-      "AS",
-      "DL",
-      "HP",
-      "KA",
-      "NE",
-      "RJ",
-      "TN"
-    ]
-  },
-  {
-    "planId": "airtel_3999_365_2",
-    "price": 3999,
-    "category": "Truly Unlimited",
-    "validity": {
-      "days": 365,
-      "unit": "Calendar Day(s)"
-    },
-    "data": {
-      "isUnlimited": true,
       "isPerDay": false,
       "perDayData": null,
       "totalData": null,
@@ -3373,23 +3699,31 @@
     },
     "fiveG": true,
     "available_circles": [
+      "AP",
+      "AS",
       "BH",
+      "DL",
       "GJ",
+      "HP",
       "HR",
+      "KA",
       "KL",
       "KO",
       "MH",
       "MP",
       "MU",
+      "NE",
       "OD",
       "PB",
+      "RJ",
+      "TN",
       "UE",
       "UW",
       "WB"
     ]
   },
   {
-    "planId": "airtel_3999_365_3",
+    "planId": "airtel_3999_365_2",
     "price": 3999,
     "category": "Truly Unlimited",
     "validity": {
@@ -3398,8 +3732,8 @@
     },
     "data": {
       "isUnlimited": true,
-      "isPerDay": true,
-      "perDayData": 2.5,
+      "isPerDay": false,
+      "perDayData": null,
       "totalData": null,
       "unit": "GB"
     },

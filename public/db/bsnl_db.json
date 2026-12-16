@@ -1140,10 +1140,219 @@
   },
   {
     "plan_details": {
+      "planName": "STV-TRAI-172",
+      "price": 172,
+      "validity": {
+        "days": 28,
+        "unit": "days",
+        "isCalendarMonth": false
+      },
+      "data": {
+        "isUnlimited": false,
+        "dailyLimit": null,
+        "totalLimit": null,
+        "postFUPSpeed": 40,
+        "hasSpeedReduction": false
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": {
+          "local": true,
+          "std": true,
+          "roaming": true,
+          "mtnlIncluded": true
+        }
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalLimit": null
+      },
+      "specialConditions": {
+        "isGP2": false,
+        "isJK20": false,
+        "isCUGPolice": false
+      },
+      "freebiesValidity": {
+        "days": 28,
+        "isSameAsPlanValidity": true
+      }
+    },
+    "available_circles": [
+      "AN",
+      "AP",
+      "AR",
+      "AS",
+      "BR",
+      "CN",
+      "JH",
+      "KA",
+      "KL",
+      "KO",
+      "LD",
+      "ML",
+      "MN",
+      "MZ",
+      "NL",
+      "OR",
+      "PY",
+      "SK",
+      "TN",
+      "TR",
+      "TS",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "planName": "STV-TRAI-184",
+      "price": 184,
+      "validity": {
+        "days": 30,
+        "unit": "days",
+        "isCalendarMonth": false
+      },
+      "data": {
+        "isUnlimited": false,
+        "dailyLimit": null,
+        "totalLimit": null,
+        "postFUPSpeed": 40,
+        "hasSpeedReduction": false
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": {
+          "local": true,
+          "std": true,
+          "roaming": true,
+          "mtnlIncluded": true
+        }
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalLimit": null
+      },
+      "specialConditions": {
+        "isGP2": false,
+        "isJK20": false,
+        "isCUGPolice": false
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "isSameAsPlanValidity": true
+      }
+    },
+    "available_circles": [
+      "AN",
+      "AP",
+      "AR",
+      "AS",
+      "BR",
+      "CN",
+      "JH",
+      "KA",
+      "KL",
+      "KO",
+      "LD",
+      "ML",
+      "MN",
+      "MZ",
+      "NL",
+      "OR",
+      "PY",
+      "TN",
+      "TR",
+      "TS"
+    ]
+  },
+  {
+    "plan_details": {
+      "planName": "STV-TRAI-190",
+      "price": 190,
+      "validity": {
+        "days": 30,
+        "unit": "days",
+        "isCalendarMonth": true
+      },
+      "data": {
+        "isUnlimited": false,
+        "dailyLimit": null,
+        "totalLimit": null,
+        "postFUPSpeed": 40,
+        "hasSpeedReduction": false
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": {
+          "local": true,
+          "std": true,
+          "roaming": true,
+          "mtnlIncluded": true
+        }
+      },
+      "sms": {
+        "dailyLimit": 100,
+        "totalLimit": null
+      },
+      "specialConditions": {
+        "isGP2": false,
+        "isJK20": false,
+        "isCUGPolice": false
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "isSameAsPlanValidity": true
+      }
+    },
+    "available_circles": [
+      "AN",
+      "AP",
+      "AR",
+      "AS",
+      "BR",
+      "CH",
+      "CN",
+      "CT",
+      "DD",
+      "DN",
+      "GA",
+      "GJ",
+      "HP",
+      "HR",
+      "JH",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "LD",
+      "MH",
+      "ML",
+      "MN",
+      "MP",
+      "MZ",
+      "NL",
+      "OR",
+      "PB",
+      "PY",
+      "RJ",
+      "SK",
+      "TN",
+      "TR",
+      "TS",
+      "UE",
+      "UK",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
       "planName": "PV-197",
       "price": 197,
       "validity": {
-        "days": 35,
+        "days": 28,
         "unit": "days",
         "isCalendarMonth": false
       },
@@ -1177,7 +1386,7 @@
         "isCUGPolice": false
       },
       "freebiesValidity": {
-        "days": 35,
+        "days": 28,
         "isSameAsPlanValidity": true
       }
     },
@@ -1357,7 +1566,7 @@
       "planName": "STV-202",
       "price": 202,
       "validity": {
-        "days": 32,
+        "days": 28,
         "unit": "days",
         "isCalendarMonth": false
       },
@@ -1391,7 +1600,7 @@
         "isCUGPolice": false
       },
       "freebiesValidity": {
-        "days": 32,
+        "days": 28,
         "isSameAsPlanValidity": true
       }
     },
@@ -2122,7 +2331,7 @@
       "planName": "Voice-319",
       "price": 319,
       "validity": {
-        "days": 60,
+        "days": 56,
         "unit": "days",
         "isCalendarMonth": false
       },
@@ -2156,7 +2365,7 @@
         "isCUGPolice": false
       },
       "freebiesValidity": {
-        "days": 60,
+        "days": 56,
         "isSameAsPlanValidity": true
       }
     },
@@ -3798,6 +4007,54 @@
     },
     "available_circles": [
       "OR"
+    ]
+  },
+  {
+    "plan_details": {
+      "planName": "COMBOSTV-3099",
+      "price": 3099,
+      "validity": {
+        "days": 60,
+        "unit": "days",
+        "isCalendarMonth": false
+      },
+      "data": {
+        "isUnlimited": false,
+        "dailyLimit": null,
+        "totalLimit": {
+          "amount": 15.0,
+          "unit": "GB"
+        },
+        "postFUPSpeed": 40,
+        "hasSpeedReduction": false
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": 500,
+        "coverage": {
+          "local": true,
+          "std": true,
+          "roaming": true,
+          "mtnlIncluded": true
+        }
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalLimit": null
+      },
+      "specialConditions": {
+        "isGP2": false,
+        "isJK20": false,
+        "isCUGPolice": false
+      },
+      "freebiesValidity": {
+        "days": 60,
+        "isSameAsPlanValidity": true
+      }
+    },
+    "available_circles": [
+      "GA",
+      "MH"
     ]
   }
 ]

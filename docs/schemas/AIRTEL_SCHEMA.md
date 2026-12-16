@@ -167,10 +167,11 @@ Object containing data allocation details:
 #### `data.totalData`
 - **Type:** `number | null`
 - **Description:** Total data allocation for entire plan validity
-- **Range:** 1.0 GB to 60.0 GB
+- **Range:** 0.5 GB to 60.0 GB
 - **Examples:**
   - `50.0` - 50GB total
   - `25.0` - 25GB total
+  - `0.4883` - 500 MB (₹29 / 30 d data pack; MB amounts are stored in GB as MB / 1024, since 2026-12)
   - `null` - No specific total (daily allocation or truly unlimited)
 - **Note:** Can coexist with `perDayData` for clarity
 

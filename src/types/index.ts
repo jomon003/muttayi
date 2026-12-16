@@ -70,6 +70,7 @@ export interface AirtelPlan {
 // Jio Plan Structure
 export interface JioPlan {
   id: string;
+  name?: string;  // Offer tag / plan name from extraction (e.g. "UNLIMITED NIGHT DATA")
   price: number;
   validityDays: number;
   isCalendarMonth?: boolean;  // True if validity is "Calendar Month" (recharge on same day each month)

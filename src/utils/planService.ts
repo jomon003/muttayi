@@ -110,10 +110,17 @@ export class PlanNormalizer {
     // For Jio, a plan is "unlimited" if:
     // 1. It has dailyData (daily FUP cap) - means unlimited at reduced speed after cap
     // 2. It's in "True 5G Unlimited Plans" category
+    // 3. It has unlimited 5G and unlimited calls (no-cap plans like Rs.399)
+    // 4. It's a data pack with unlimited 5G and no data amount (Rs.15 / Rs.25 "Unlimited 5G"
+    //    packs, 2026-12) - except night-only packs (Rs.50 "Unlimited Night Data")
     // Data-only packs with just totalData are NOT unlimited
+    const isUnlimitedDataPack = !!plan.planType?.isDataPack && plan.unlimited5G &&
+                                !plan.dailyData?.amount && !plan.totalData?.amount &&
+                                !/night/i.test(plan.name ?? '');
     const isUnlimitedData = !!(plan.dailyData?.amount) ||
                             plan.category === 'True 5G Unlimited Plans' ||
-                            (plan.unlimited5G && plan.voice?.isUnlimited);
+                            (plan.unlimited5G && plan.voice?.isUnlimited) ||
+                            isUnlimitedDataPack;
 
     return {
       id: plan.id,

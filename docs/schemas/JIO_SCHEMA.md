@@ -53,6 +53,7 @@ interface JioPlansDatabase {
 
 interface JioPlan {
   id: string;                                  // Unique plan identifier (e.g., "pop_100")
+  name?: string;                               // Offer tag shown by Jio, e.g. "UNLIMITED NIGHT DATA" (read by the app since 2026-12)
   price: number;                               // Plan price in INR (₹)
   validityDays: number;                        // Validity period in days
   dailyData: DailyDataObj | null;              // Daily data allocation
@@ -158,6 +159,7 @@ interface TotalDataObj {
   - `null` - No daily allocation (uses total data or no data)
 - **Usage:** When present, data resets daily
 - **Range:** 2.0 GB to 2.5 GB per day (typical)
+- **2026-12:** plans Jio lists as "Unlimited 4G and 5G Data" with no daily cap (₹399 / 28 d, ₹3999 / 365 d) have `dailyData: null` **and** `totalData: null` with `unlimited5G: true` and unlimited calls — the app shows them as "Truly Unlimited". Jio states no FUP for them.
 
 ### `totalData`
 - **Type:** `{ amount: number } | null`
@@ -195,19 +197,20 @@ Object containing SMS benefits:
 
 #### `sms.dailyLimit`
 - **Type:** `number | null`
-- **Description:** Daily SMS quota
+- **Description:** Daily SMS quota — only when jio.com shows the SMS row as "N SMS/Day"
 - **Common Values:**
   - `100` - Standard for full recharge plans
-  - `null` - No SMS benefit
+  - `null` - No SMS benefit, or the quota is a pack total (see `totalCount`)
 - **Usage:** Resets every day
 
 #### `sms.totalCount`
 - **Type:** `number | null`
 - **Description:** Total SMS count for entire validity
 - **Examples:**
+  - `300` - voice-only / value / feature-phone plans (jio.com shows a bare "300")
+  - `1000` - ₹448 / 84 d voice-only plan; `3600` - ₹1748 / 336 d
   - `null` - Uses daily limit or no SMS
-  - Rarely used alongside dailyLimit
-- **Note:** Most plans use `dailyLimit` instead
+- **Note:** Since 2026-12 a bare number in the SMS row (no "/Day") is stored here, not in `dailyLimit`. Before that, these plans wrongly showed e.g. "300 SMS/day".
 
 ### `has5G`
 - **Type:** `boolean`
@@ -355,6 +358,7 @@ Object containing plan type flags:
   - `false` - Full recharge plan
 - **Note:** Data packs don't provide validity
 - **2026-10:** any non-feature-phone plan with **no calls but some data** is marked `isDataPack`, even if it sits in another tab — e.g. OTT passes ₹550/₹2000, gaming packs ₹48/₹98/₹298, ₹111 Flexi pack. Hidden in the app unless "Include Data Packs & Add-ons" is on.
+- **2026-12:** "some data" includes data rows with no amount: ₹15 / 1 d and ₹25 / 2 d ("5G Data: Unlimited") and ₹50 / 28 d ("Unlimited 4G and 5G Data (12:00 AM to 5:00 AM daily)"). jio.com lists all three under "Data Add-On Packs with Validity (No Voice and SMS)". They have `dailyData: null`, `totalData: null`, `unlimited5G: true`. The app shows ₹15 / ₹25 as "Truly Unlimited"; plans whose `name` contains "NIGHT" (₹50) are excluded from that and show "No data".
 
 #### `planType.isAddOn`
 - **Type:** `boolean` (added 2026-10)
