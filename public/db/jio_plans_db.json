@@ -137,16 +137,12 @@
     },
     {
       "id": "jio_399_28_4",
-      "name": "CANVA PRO WORTH ₹4000",
+      "name": "TRULY UNLIMITED DATA + OTTS",
       "price": 399,
       "validityDays": 28,
       "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.5
-      },
-      "totalData": {
-        "amount": 70.0
-      },
+      "dailyData": null,
+      "totalData": null,
       "voice": {
         "isUnlimited": true,
         "minutes": null
@@ -161,7 +157,8 @@
         "fancode": true,
         "hotstar": true,
         "jioTV": true,
-        "jioCloud": true
+        "jioCloud": true,
+        "jioGames": true
       },
       "planType": {
         "isRecharge": true,
@@ -175,8 +172,18 @@
       },
       "category": "Popular Plans",
       "description": "Jio Popular Plans",
-      "benefits": [],
-      "terms": ""
+      "benefits": [
+        "JioGames Mobile",
+        "JioHotstar Mobile+ Hollywood",
+        "FanCode (via JioTV)",
+        "Justdial Lite",
+        "Hyperlocal coupons",
+        "Digital Diary",
+        "JioAICloud: 50 GB free storage",
+        "Free 12-month Canva Pro worth ₹4000",
+        "₹100 in JioMart Wallet"
+      ],
+      "terms": "Unlimited 4G and 5G data with no FUP specified by Jio. Unlimited 5G for eligible subscribers."
     },
     {
       "id": "jio_899_90_5",
@@ -666,16 +673,12 @@
     },
     {
       "id": "jio_3999_365_17",
-      "name": "FANCODE + AI +MOVIES+HOLLYWOOD",
+      "name": "UNLIMITED DATA 4G+5G AND OTTS",
       "price": 3999,
       "validityDays": 365,
       "isCalendarMonth": false,
-      "dailyData": {
-        "amount": 2.5
-      },
-      "totalData": {
-        "amount": 912.5
-      },
+      "dailyData": null,
+      "totalData": null,
       "voice": {
         "isUnlimited": true,
         "minutes": null
@@ -704,7 +707,7 @@
       "category": "Popular Plans",
       "description": "Jio Popular Plans",
       "benefits": [],
-      "terms": ""
+      "terms": "Unlimited 4G and 5G data with no FUP specified by Jio. Unlimited 5G for eligible subscribers."
     },
     {
       "id": "jio_2025_200_18",
