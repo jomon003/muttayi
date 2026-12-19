@@ -320,6 +320,86 @@
   },
   {
     "plan_details": {
+      "category": "ott",
+      "planName": "STV_35",
+      "price": 35,
+      "noServiceValidity": true,
+      "validity": {
+        "days": 7,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 7,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": 1.0,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV",
+          "Sony LIV"
+        ],
+        "details": "•choose any 2 OTTs for 28 Days | •1 GB for 7 Days | •pick from SonyLIV South, Chaupal & more",
+        "validityDays": 7
+      },
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
       "category": "popular packs",
       "planName": "STV_48",
       "price": 48,
@@ -434,13 +514,153 @@
           "std": 1.5
         }
       },
-      "ottBenefits": {
-        "services": [
-          "unlimited"
-        ],
-        "details": "•pack expires at midnight | •no service validity | •no outgoing SMS",
-        "validityDays": 1
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "data",
+      "planName": "STV_51",
+      "price": 51,
+      "noServiceValidity": true,
+      "validity": {
+        "days": 28,
+        "unit": "Calendar Day(s)"
       },
+      "freebiesValidity": {
+        "days": 28,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "data",
+      "planName": "STV_52",
+      "price": 52,
+      "noServiceValidity": true,
+      "validity": {
+        "days": 7,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 7,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": false,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
       "entertainment": null,
       "fiveG": false
     },
@@ -770,23 +990,23 @@
   },
   {
     "plan_details": {
-      "category": "unlimited",
-      "planName": "STV_98",
-      "price": 98,
-      "noServiceValidity": false,
+      "category": "data",
+      "planName": "STV_97",
+      "price": 97,
+      "noServiceValidity": true,
       "validity": {
-        "days": 15,
+        "days": 28,
         "unit": "Calendar Day(s)"
       },
       "freebiesValidity": {
-        "days": 15,
+        "days": 28,
         "unit": "Calendar Day(s)"
       },
       "data": {
         "isUnlimited": false,
         "isPerDay": false,
         "perDayData": null,
-        "totalData": 0.1953125,
+        "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
         "backupData": null,
@@ -794,12 +1014,11 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": true,
+        "isUnlimited": false,
         "minutes": null,
         "coverage": [
           "local",
-          "STD",
-          "roaming"
+          "STD"
         ],
         "tariff": null,
         "nightCalling": null
@@ -817,9 +1036,29 @@
       "fiveG": false
     },
     "available_circles": [
+      "AP",
       "AS",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
       "NE",
-      "OD"
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -865,13 +1104,7 @@
           "std": 1.5
         }
       },
-      "ottBenefits": {
-        "services": [
-          "unlimited"
-        ],
-        "details": "•Data Pack | •no service validity | •no outgoing SMS",
-        "validityDays": 2
-      },
+      "ottBenefits": null,
       "entertainment": null,
       "fiveG": false
     },
@@ -1049,6 +1282,62 @@
   },
   {
     "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_142",
+      "price": 142,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 28,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 28,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 300,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "HP",
+      "JK",
+      "NE",
+      "OD"
+    ]
+  },
+  {
+    "plan_details": {
       "category": "data",
       "planName": "Data 1GB/Day",
       "price": 145,
@@ -1158,7 +1447,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1225,7 +1514,7 @@
           "Sony LIV",
           "Vi Movies & TV"
         ],
-        "details": "•19 OTTs on Vi Movies & TV App | •Watch on Mobile only | •No Service Validity",
+        "details": "•SonyLIV, ZEE5, FanCode + 16 OTTs on Mobile | •watch with Vi Movies & TV App",
         "validityDays": 30
       },
       "entertainment": null,
@@ -1255,58 +1544,6 @@
       "UE",
       "UW",
       "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited",
-      "planName": "STV_155",
-      "price": 155,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 20,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 20,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": false,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": 1.0,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": false
-    },
-    "available_circles": [
-      "BH"
     ]
   },
   {
@@ -1347,7 +1584,119 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "HP",
+      "JK",
+      "NE",
+      "OD"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_156",
+      "price": 156,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 300,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "HP",
+      "JK",
+      "NE",
+      "OD"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_158",
+      "price": 158,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1451,79 +1800,6 @@
       "price": 179,
       "noServiceValidity": false,
       "validity": {
-        "days": 24,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 24,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": false,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": 1.0,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV"
-        ],
-        "details": "•unlimited calls | •Watch FREE OTTs and LIVE TV",
-        "validityDays": 24
-      },
-      "entertainment": null,
-      "fiveG": false
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "CN",
-      "GJ",
-      "HR",
-      "KA",
-      "KL",
-      "KO",
-      "MP",
-      "MU",
-      "PB",
-      "RJ",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited",
-      "planName": "STV_179",
-      "price": 179,
-      "noServiceValidity": false,
-      "validity": {
         "days": 28,
         "unit": "Calendar Day(s)"
       },
@@ -1555,7 +1831,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1581,23 +1857,23 @@
   },
   {
     "plan_details": {
-      "category": "unlimited",
-      "planName": "STV_189",
-      "price": 189,
+      "category": "plan voucher",
+      "planName": "STV_185",
+      "price": 185,
       "noServiceValidity": false,
       "validity": {
-        "days": 26,
+        "days": 28,
         "unit": "Calendar Day(s)"
       },
       "freebiesValidity": {
-        "days": 26,
+        "days": 28,
         "unit": "Calendar Day(s)"
       },
       "data": {
         "isUnlimited": false,
         "isPerDay": false,
         "perDayData": null,
-        "totalData": 1.0,
+        "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
         "backupData": null,
@@ -1617,7 +1893,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1686,7 +1962,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1742,7 +2018,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1817,7 +2093,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -1888,13 +2164,14 @@
         "services": [
           "JioHotstar",
           "Sony LIV",
-          "Zee5"
+          "Zee5",
+          "Vi Movies & TV"
         ],
-        "details": "•JioHotstar, SonyLIV, ZEE5 + 17 OTTs | •No Service Validity",
+        "details": "•JioHotstar, SonyLIV + 18 OTTs | •watch with Vi Movies & TV App | •30GB 4G + unlimited 5G",
         "validityDays": 28
       },
       "entertainment": null,
-      "fiveG": false
+      "fiveG": true
     },
     "available_circles": [
       "AP",
@@ -1987,6 +2264,144 @@
       "MU",
       "NE",
       "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_203",
+      "price": 203,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 300,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_206",
+      "price": 206,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 300,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
       "PB",
       "RJ",
       "TN",
@@ -2106,7 +2521,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -2175,7 +2590,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -2230,7 +2645,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -2286,7 +2701,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -2348,11 +2763,12 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
@@ -2433,7 +2849,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -2502,6 +2918,7 @@
       },
       "ottBenefits": {
         "services": [
+          "Spotify Premium",
           "JioHotstar",
           "Zee5",
           "Sony LIV"
@@ -2564,11 +2981,86 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_234",
+      "price": 234,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": 4.0,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
@@ -2649,7 +3141,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -2679,6 +3171,80 @@
       "MP",
       "MU",
       "PB",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_242",
+      "price": 242,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 30,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": 4.0,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "AS",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HP",
+      "HR",
+      "JK",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "NE",
+      "OD",
+      "PB",
+      "RJ",
       "TN",
       "UE",
       "UW",
@@ -2732,9 +3298,10 @@
         "services": [
           "JioHotstar",
           "Zee5",
+          "Sony LIV",
           "Vi Movies & TV"
         ],
-        "details": "•20 OTTs with Vi Movies & TV App | •Watch on TV & Mobile | •No Service Validity",
+        "details": "•JioHotstar, SonyLIV + 18 OTTs on TV & Mobile | •watch with Vi Movies & TV App",
         "validityDays": 30
       },
       "entertainment": null,
@@ -2803,7 +3370,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -2855,7 +3422,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -2912,7 +3479,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -2965,7 +3532,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 300,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -3118,7 +3685,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 600,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -3173,7 +3740,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3248,7 +3815,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3310,7 +3877,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3379,7 +3946,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3435,7 +4002,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3515,13 +4082,7 @@
           "std": 1.5
         }
       },
-      "ottBenefits": {
-        "services": [
-          "work from home"
-        ],
-        "details": "•work from home offer | •no outgoing SMS",
-        "validityDays": 28
-      },
+      "ottBenefits": null,
       "entertainment": null,
       "fiveG": false
     },
@@ -3567,8 +4128,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 1.5,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -3577,24 +4138,31 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
           "std": 1.5
         }
       },
-      "ottBenefits": null,
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV"
+        ],
+        "details": "•Unlimited 5G Data | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
+        "validityDays": 28
+      },
       "entertainment": null,
       "fiveG": true
     },
@@ -3614,6 +4182,7 @@
       "PB",
       "RJ",
       "TN",
+      "UE",
       "UW",
       "WB"
     ]
@@ -3655,7 +4224,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3678,58 +4247,6 @@
       "JK",
       "NE",
       "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "popular packs",
-      "planName": "STV_349",
-      "price": 349,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.5,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "UE"
     ]
   },
   {
@@ -3769,7 +4286,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3824,17 +4341,18 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3853,7 +4371,9 @@
     },
     "available_circles": [
       "CN",
+      "GJ",
       "HR",
+      "KL",
       "KO",
       "MH",
       "MU",
@@ -3901,7 +4421,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -3923,119 +4443,6 @@
       "price": 365,
       "noServiceValidity": false,
       "validity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Watch FREE OTTs and LIVE TV | •Unlimited Calls",
-        "validityDays": 28
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "GJ"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "popular packs",
-      "planName": "STV_365",
-      "price": 365,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "KL"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "popular packs",
-      "planName": "STV_365",
-      "price": 365,
-      "noServiceValidity": false,
-      "validity": {
         "days": 30,
         "unit": "Calendar Day(s)"
       },
@@ -4066,7 +4473,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4129,7 +4536,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 600,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -4198,7 +4605,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 600,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -4246,24 +4653,31 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
           "std": 1.5
         }
       },
-      "ottBenefits": null,
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV"
+        ],
+        "details": "•12am-12pm Unlimited Data | •Weekend Data Rollover",
+        "validityDays": 28
+      },
       "entertainment": null,
       "fiveG": true
     },
@@ -4308,7 +4722,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4366,7 +4780,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4428,7 +4842,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4469,8 +4883,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -4479,17 +4893,18 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4516,6 +4931,7 @@
       "MU",
       "PB",
       "TN",
+      "UE",
       "UW",
       "WB"
     ]
@@ -4557,7 +4973,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4570,67 +4986,6 @@
     },
     "available_circles": [
       "DL"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_379",
-      "price": 379,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 30,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 30,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Watch FREE OTTs and LIVE TV | •Weekend Data Rollover",
-        "validityDays": 30
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "UE"
     ]
   },
   {
@@ -4670,7 +5025,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4712,17 +5067,18 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4735,7 +5091,7 @@
           "Zee5",
           "Sony LIV"
         ],
-        "details": "•Unlimited 5G & 4G Data | •SonyLIV, ZEE5 & 17 more OTTs included with ViMTV",
+        "details": "•unlimited 5G & 4G data | •SonyLIV,ZEE5 + 17 OTTs on TV & Mob | •watch with Vi Movies & TV App",
         "validityDays": 28
       },
       "entertainment": null,
@@ -4743,61 +5099,10 @@
     },
     "available_circles": [
       "GJ",
-      "KL",
-      "MH"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_398",
-      "price": 398,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
       "HR",
+      "KL",
       "KO",
+      "MH",
       "MU",
       "PB",
       "UE",
@@ -4842,7 +5147,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4851,9 +5156,9 @@
       },
       "ottBenefits": {
         "services": [
-          "JioHotstar"
+          "Spotify Premium"
         ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls | •JioHotstar Mobile for 28Days",
+        "details": "•unlimited 5G & 4G data | •unlimited calls | •Spotify Premium for 28 days",
         "validityDays": 28
       },
       "entertainment": null,
@@ -4917,7 +5222,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -4926,9 +5231,9 @@
       },
       "ottBenefits": {
         "services": [
-          "JioHotstar"
+          "Spotify Premium"
         ],
-        "details": "•Full Day Unlimited Data | •Unlimited Calls | •JioHotstar Mobile for 28Days",
+        "details": "•unlimited data | •unlimited calls | •Spotify Premium for 28 days",
         "validityDays": 28
       },
       "entertainment": null,
@@ -4979,7 +5284,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5000,10 +5305,7 @@
       "AP",
       "BH",
       "DL",
-      "GJ",
       "KA",
-      "KL",
-      "KO",
       "MP",
       "RJ"
     ]
@@ -5045,7 +5347,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5111,7 +5413,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5130,74 +5432,17 @@
     },
     "available_circles": [
       "CN",
+      "GJ",
       "HR",
+      "KL",
+      "KO",
+      "MH",
+      "MU",
+      "PB",
       "TN",
       "UE",
       "UW",
       "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_408",
-      "price": 408,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 28,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Sony LIV"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Sony LIV Subscription",
-        "validityDays": 28
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "MH",
-      "MU",
-      "PB"
     ]
   },
   {
@@ -5237,7 +5482,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5295,7 +5540,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5304,9 +5549,12 @@
       },
       "ottBenefits": {
         "services": [
-          "Vi Movies & TV"
+          "JioHotstar",
+          "Vi Movies & TV",
+          "Zee5",
+          "Sony LIV"
         ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls | •19 OTTs on TV & Mobile on Vi Movies& TV App",
+        "details": "•unlimited 5G & 4G Data | •get JioHotstar,SonyLIV, ZEE5 +17 OTTs | •watch with Vi Movies & TV App",
         "validityDays": 28
       },
       "entertainment": null,
@@ -5357,7 +5605,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5366,10 +5614,12 @@
       },
       "ottBenefits": {
         "services": [
+          "JioHotstar",
           "Vi Movies & TV",
-          "JioHotstar"
+          "Zee5",
+          "Sony LIV"
         ],
-        "details": "•Full Day Unlimited Data | •Unlimited Calls | •19 OTTs on TV & Mobile on Vi Movies& TV App",
+        "details": "•unlimited data | •get JioHotstar,SonyLIV, ZEE5 +17 OTTs | •watch with Vi Movies & TV App",
         "validityDays": 28
       },
       "entertainment": null,
@@ -5421,7 +5671,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 600,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -5476,7 +5726,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5485,9 +5735,10 @@
       },
       "ottBenefits": {
         "services": [
+          "Spotify Premium",
           "JioHotstar"
         ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls | •Spotify Premium and JioHotstar Mobile for 28 days",
+        "details": "•unlimited 5G & 4G data | •unlimited calls | •JioHotstar & Spotify Premium for 28 days",
         "validityDays": 28
       },
       "entertainment": null,
@@ -5551,7 +5802,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5560,10 +5811,10 @@
       },
       "ottBenefits": {
         "services": [
-          "JioHotstar",
-          "Spotify Premium"
+          "Spotify Premium",
+          "JioHotstar"
         ],
-        "details": "•Unlimited Data | •Unlimited Calls | •Spotify Premium and JioHotstar Mobile for 28 days",
+        "details": "•unlimited data | •unlimited calls | •JioHotstar & Spotify Premium for 28 days",
         "validityDays": 28
       },
       "entertainment": null,
@@ -5614,7 +5865,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5623,9 +5874,12 @@
       },
       "ottBenefits": {
         "services": [
-          "Vi Movies & TV"
+          "JioHotstar",
+          "Vi Movies & TV",
+          "Zee5",
+          "Sony LIV"
         ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited calls | •19 OTTs on TV & Mobile on Vi Movies& TV App",
+        "details": "•unlimited 5G & 4G Data | •get JioHotstar,SonyLIV, ZEE5 +17 OTTs | •watch with Vi Movies & TV App",
         "validityDays": 28
       },
       "entertainment": null,
@@ -5682,7 +5936,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -5691,9 +5945,12 @@
       },
       "ottBenefits": {
         "services": [
-          "Vi Movies & TV"
+          "JioHotstar",
+          "Vi Movies & TV",
+          "Zee5",
+          "Sony LIV"
         ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls",
+        "details": "•unlimited 5G & 4G Data | •get JioHotstar,SonyLIV, ZEE5 +17 OTTs | •watch with Vi Movies & TV App",
         "validityDays": 28
       },
       "entertainment": null,
@@ -5706,20 +5963,20 @@
   },
   {
     "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_479",
-      "price": 479,
+      "category": "plan voucher",
+      "planName": "STV_470",
+      "price": 470,
       "noServiceValidity": false,
       "validity": {
-        "days": 48,
+        "days": 84,
         "unit": "Calendar Day(s)"
       },
       "freebiesValidity": {
-        "days": 48,
+        "days": 84,
         "unit": "Calendar Day(s)"
       },
       "data": {
-        "isUnlimited": true,
+        "isUnlimited": false,
         "isPerDay": false,
         "perDayData": null,
         "totalData": null,
@@ -5742,127 +5999,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MP",
-      "MU",
-      "PB",
-      "RJ",
-      "TN",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_479",
-      "price": 479,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 48,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 48,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "KA",
-      "UE"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "hero unlimited",
-      "planName": "STV_479",
-      "price": 479,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.5,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
+        "total": 900,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -5873,11 +6010,23 @@
       "fiveG": false
     },
     "available_circles": [
-      "AS",
-      "HP",
-      "JK",
-      "NE",
-      "OD"
+      "AP",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "PB",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -5923,13 +6072,7 @@
           "std": 1.5
         }
       },
-      "ottBenefits": {
-        "services": [
-          "work from home"
-        ],
-        "details": "•work from home offer | •no outgoing SMS",
-        "validityDays": 56
-      },
+      "ottBenefits": null,
       "entertainment": null,
       "fiveG": false
     },
@@ -5997,7 +6140,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 1000,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -6072,7 +6215,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 1000,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -6094,187 +6237,6 @@
       "JK",
       "NE",
       "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_579",
-      "price": 579,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KA",
-      "KL",
-      "KO",
-      "MH",
-      "MP",
-      "MU",
-      "PB",
-      "RJ",
-      "TN",
-      "UW"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "hero unlimited",
-      "planName": "STV_579",
-      "price": 579,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV"
-        ],
-        "details": "•unlimited calls | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
-        "validityDays": 56
-      },
-      "entertainment": null,
-      "fiveG": false
-    },
-    "available_circles": [
-      "AS",
-      "HP",
-      "JK",
-      "NE",
-      "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_579",
-      "price": 579,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.5,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "UE",
-      "WB"
     ]
   },
   {
@@ -6314,7 +6276,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6331,6 +6293,143 @@
       "KA",
       "MP",
       "RJ"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "unlimited 5G",
+      "planName": "STV_599",
+      "price": 599,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 56,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 56,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": true,
+        "isPerDay": true,
+        "perDayData": 1.5,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": true,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": 100,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV"
+        ],
+        "details": "•Unlimited 5G Data | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
+        "validityDays": 56
+      },
+      "entertainment": null,
+      "fiveG": true
+    },
+    "available_circles": [
+      "AP",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "hero unlimited",
+      "planName": "STV_599",
+      "price": 599,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 56,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 56,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": true,
+        "isPerDay": true,
+        "perDayData": 2.0,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": true,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": 100,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV"
+        ],
+        "details": "•unlimited calls | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
+        "validityDays": 56
+      },
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "HP",
+      "JK",
+      "NE",
+      "OD"
     ]
   },
   {
@@ -6370,7 +6469,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6423,7 +6522,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6497,7 +6596,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6546,17 +6645,18 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6620,7 +6720,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6641,126 +6741,6 @@
       "UE",
       "UW",
       "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_666",
-      "price": 666,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 64,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 64,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MP",
-      "MU",
-      "PB",
-      "RJ",
-      "TN",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_666",
-      "price": 666,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 64,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 64,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.5,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "KA",
-      "UE"
     ]
   },
   {
@@ -6800,7 +6780,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6852,7 +6832,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6888,8 +6868,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -6909,7 +6889,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6918,8 +6898,8 @@
       },
       "ottBenefits": {
         "services": [
-          "Amazon Prime Lite",
-          "Amazon Prime"
+          "Amazon Prime",
+          "Amazon Prime Lite"
         ],
         "details": "•Unlimited 5G Data | •Unlimited Calls | •Amazon Prime Lite for 56 Days",
         "validityDays": 56
@@ -6930,9 +6910,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
       "KA",
+      "KL",
+      "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -6972,7 +6965,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -6981,7 +6974,8 @@
       },
       "ottBenefits": {
         "services": [
-          "Amazon Prime"
+          "Amazon Prime",
+          "Amazon Prime Lite"
         ],
         "details": "•Full Day Unlimited Data | •Unlimited Calls | •Prime Lite subscription for 56 Day",
         "validityDays": 56
@@ -6995,261 +6989,6 @@
       "JK",
       "NE",
       "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_696",
-      "price": 696,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime",
-          "Amazon Prime Lite"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited Calls | •Amazon Prime Lite for 56 Days",
-        "validityDays": 56
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "HR",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_696",
-      "price": 696,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime",
-          "Amazon Prime Lite"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Amazon Prime Lite for 56 Days",
-        "validityDays": 56
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "DL",
-      "MH",
-      "MU",
-      "PB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_696",
-      "price": 696,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Unlimited Calls",
-        "validityDays": 56
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "GJ",
-      "KL"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_696",
-      "price": 696,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime",
-          "Amazon Prime Lite"
-        ],
-        "details": "•Unlimited 5G Data | •Unlimited Calls | •Amazon Prime Lite for 56 Days",
-        "validityDays": 56
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "KO"
     ]
   },
   {
@@ -7289,7 +7028,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -7303,182 +7042,6 @@
     "available_circles": [
       "CN",
       "TN"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_719",
-      "price": 719,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 72,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 72,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MP",
-      "MU",
-      "PB",
-      "RJ",
-      "TN",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_719",
-      "price": 719,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 72,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 72,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "KA",
-      "UE"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "hero unlimited",
-      "planName": "STV_719",
-      "price": 719,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.5,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": false
-    },
-    "available_circles": [
-      "AS",
-      "HP",
-      "JK",
-      "NE",
-      "OD"
     ]
   },
   {
@@ -7518,7 +7081,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -7579,7 +7142,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -7616,8 +7179,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 3.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -7637,7 +7200,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -7646,11 +7209,10 @@
       },
       "ottBenefits": {
         "services": [
-          "Zee5",
-          "Sony LIV",
-          "Vi Movies & TV"
+          "Vi Movies & TV",
+          "Sony LIV"
         ],
-        "details": "•Unlimited 5G Data | •Unlimited calls | •Includes SonyLIV, ZEE5 + 17 OTTs on Vi Movies & TV app",
+        "details": "•unlimited 5G data | •unlimited calls | •SonyLIV +18 OTTS with Vi Movies & TV app",
         "validityDays": 56
       },
       "entertainment": null,
@@ -7659,9 +7221,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
       "KA",
+      "KL",
+      "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -7701,7 +7276,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -7711,10 +7286,9 @@
       "ottBenefits": {
         "services": [
           "Vi Movies & TV",
-          "Zee5",
           "Sony LIV"
         ],
-        "details": "•Full Day Unlimited Data | •Unlimited Calls | •Includes SonyLIV, ZEE5 + 17 OTTs on Vi Movies & TV app",
+        "details": "•unlimited data | •unlimited calls | •SonyLIV +18 OTTS with Vi Movies & TV app",
         "validityDays": 56
       },
       "entertainment": null,
@@ -7726,149 +7300,6 @@
       "JK",
       "NE",
       "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_795",
-      "price": 795,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 56,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 3.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV",
-          "Zee5",
-          "Sony LIV"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited calls | •Includes SonyLIV, ZEE5 + 17 OTTs on Vi Movies & TV app",
-        "validityDays": 56
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MU",
-      "PB",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_799",
-      "price": 799,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 77,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 77,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MP",
-      "MU",
-      "PB",
-      "RJ",
-      "TN",
-      "UW",
-      "WB"
     ]
   },
   {
@@ -7908,60 +7339,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "KA",
-      "UE"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_859",
-      "price": 859,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 1.5,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -7977,6 +7355,7 @@
       "BH",
       "CN",
       "DL",
+      "GJ",
       "HR",
       "KA",
       "KL",
@@ -7990,119 +7369,6 @@
       "UE",
       "UW",
       "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "hero unlimited",
-      "planName": "STV_859",
-      "price": 859,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV"
-        ],
-        "details": "•unlimited calls | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": false
-    },
-    "available_circles": [
-      "AS",
-      "HP",
-      "JK",
-      "NE",
-      "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_859",
-      "price": 859,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "GJ"
     ]
   },
   {
@@ -8142,7 +7408,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8159,6 +7425,143 @@
       "KA",
       "MP",
       "RJ"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "unlimited 5G",
+      "planName": "STV_899",
+      "price": 899,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 84,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 84,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": true,
+        "isPerDay": true,
+        "perDayData": 1.5,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": true,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": 100,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV"
+        ],
+        "details": "•unlimited calls | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
+        "validityDays": 84
+      },
+      "entertainment": null,
+      "fiveG": true
+    },
+    "available_circles": [
+      "AP",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "hero unlimited",
+      "planName": "STV_899",
+      "price": 899,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 84,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 84,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": true,
+        "isPerDay": true,
+        "perDayData": 2.0,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": true,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": 100,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": {
+        "services": [
+          "Vi Movies & TV"
+        ],
+        "details": "•unlimited calls | •Watch FREE OTTs and LIVE TV | •weekend data rollover",
+        "validityDays": 84
+      },
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "HP",
+      "JK",
+      "NE",
+      "OD"
     ]
   },
   {
@@ -8198,7 +7601,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8251,7 +7654,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8311,7 +7714,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8346,8 +7749,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -8367,7 +7770,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8376,10 +7779,10 @@
       },
       "ottBenefits": {
         "services": [
-          "Zee5",
+          "Vi Movies & TV",
           "Sony LIV"
         ],
-        "details": "•Unlimited 5G Data | •Unlimited Calls | •SonyLIV, ZEE5 & 17 more OTTs included",
+        "details": "•unlimited 5G data | •unlimited calls | •SonyLIV +18 OTTS with Vi Movies & TV app",
         "validityDays": 84
       },
       "entertainment": null,
@@ -8388,9 +7791,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
       "KA",
+      "KL",
+      "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -8430,7 +7846,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8440,10 +7856,9 @@
       "ottBenefits": {
         "services": [
           "Vi Movies & TV",
-          "Zee5",
           "Sony LIV"
         ],
-        "details": "•Full Day Unlimited Data | •Unlimited Calls | •SonyLIV, ZEE5 & 17 more OTTs included",
+        "details": "•unlimited data | •unlimited calls | •SonyLIV +18 OTTS with Vi Movies & TV app",
         "validityDays": 84
       },
       "entertainment": null,
@@ -8455,82 +7870,6 @@
       "JK",
       "NE",
       "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_979",
-      "price": 979,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV",
-          "Zee5",
-          "Sony LIV"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited Calls | •SonyLIV, ZEE5 & 17 more OTTs included",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MU",
-      "PB",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
     ]
   },
   {
@@ -8549,8 +7888,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -8570,7 +7909,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8590,10 +7929,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
       "KA",
+      "KL",
       "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -8633,7 +7984,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8661,194 +8012,6 @@
   {
     "plan_details": {
       "category": "unlimited 5G",
-      "planName": "STV_994",
-      "price": 994,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "JioHotstar"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited calls | •JioHotstar Mobile",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "HR",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_994",
-      "price": 994,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "JioHotstar"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •JioHotstar Mobile",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "DL",
-      "MH",
-      "MU",
-      "PB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_994",
-      "price": 994,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "GJ",
-      "KL"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
       "planName": "STV_996",
       "price": 996,
       "noServiceValidity": false,
@@ -8862,8 +8025,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -8883,7 +8046,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8892,8 +8055,8 @@
       },
       "ottBenefits": {
         "services": [
-          "Amazon Prime Lite",
-          "Amazon Prime"
+          "Amazon Prime",
+          "Amazon Prime Lite"
         ],
         "details": "•Unlimited 5G Data | •Unlimited Calls | •Amazon Prime Lite",
         "validityDays": 84
@@ -8904,9 +8067,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
       "KA",
+      "KL",
+      "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -8946,7 +8122,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -8955,7 +8131,8 @@
       },
       "ottBenefits": {
         "services": [
-          "Amazon Prime"
+          "Amazon Prime",
+          "Amazon Prime Lite"
         ],
         "details": "•Full Day Unlimited Data | •Unlimited Calls | •Prime Lite subscription for 84 Day",
         "validityDays": 84
@@ -8974,141 +8151,6 @@
   {
     "plan_details": {
       "category": "unlimited 5G",
-      "planName": "STV_996",
-      "price": 996,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited Calls",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "HR",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_996",
-      "price": 996,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Unlimited Calls",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "DL",
-      "GJ",
-      "KL",
-      "KO",
-      "MH",
-      "MU",
-      "PB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
       "planName": "STV_998",
       "price": 998,
       "noServiceValidity": false,
@@ -9122,8 +8164,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -9143,7 +8185,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9163,12 +8205,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
       "GJ",
+      "HR",
       "KA",
       "KL",
       "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -9208,7 +8260,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9231,137 +8283,6 @@
       "JK",
       "NE",
       "OD"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_998",
-      "price": 998,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Sony LIV"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited calls | •Sony LIV Subscription",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "HR",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_998",
-      "price": 998,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 84,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Sony LIV"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Sony LIV Subscription",
-        "validityDays": 84
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "DL",
-      "MH",
-      "MU",
-      "PB"
     ]
   },
   {
@@ -9401,7 +8322,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9453,7 +8374,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9510,7 +8431,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9563,7 +8484,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9625,7 +8546,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 1800,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -9694,7 +8615,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 1800,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -9749,7 +8670,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9859,8 +8780,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -9880,7 +8801,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -9889,6 +8810,7 @@
       },
       "ottBenefits": {
         "services": [
+          "Netflix (TV+Mobile)",
           "Netflix"
         ],
         "details": "•Unlimited 5G Data | •Unlimited calls | •70 days of Netflix Basic",
@@ -9900,10 +8822,20 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "HR",
       "KA",
       "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -9943,7 +8875,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10010,7 +8942,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10019,136 +8951,11 @@
       },
       "ottBenefits": {
         "services": [
-          "Netflix"
+          "Netflix (TV+Mobile)"
         ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited calls | •70 days of Netflix Basic",
+        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Unlimited calls",
         "validityDays": 70
       },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "HR",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_1198",
-      "price": 1198,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 70,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 70,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Netflix"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •70 days of Netflix Basic",
-        "validityDays": 70
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "DL",
-      "MH",
-      "MU",
-      "PB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_1198",
-      "price": 1198,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 70,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 70,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": null,
       "entertainment": null,
       "fiveG": true
     },
@@ -10194,7 +9001,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10203,6 +9010,7 @@
       },
       "ottBenefits": {
         "services": [
+          "Netflix (TV+Mobile)",
           "Netflix"
         ],
         "details": "•Unlimited 5G & 4G Data | •Unlimited calls | •84 days of Netflix Basic",
@@ -10269,7 +9077,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10311,8 +9119,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 1.5,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -10332,7 +9140,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10401,7 +9209,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10457,7 +9265,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10474,6 +9282,62 @@
       "KA",
       "MP",
       "RJ"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_1770",
+      "price": 1770,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 365,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 365,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 3600,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "HP",
+      "JK",
+      "NE",
+      "OD"
     ]
   },
   {
@@ -10513,7 +9377,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10527,6 +9391,75 @@
     "available_circles": [
       "CN",
       "TN"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "plan voucher",
+      "planName": "STV_1849",
+      "price": 1849,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 365,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 365,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": false,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": null,
+        "total": 3600,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": null,
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AP",
+      "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "KL",
+      "KO",
+      "MH",
+      "MP",
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -10566,7 +9499,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10626,7 +9559,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10683,7 +9616,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10736,7 +9669,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10798,7 +9731,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 3600,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -10867,7 +9800,7 @@
       },
       "sms": {
         "perDay": null,
-        "total": null,
+        "total": 3600,
         "charges": {
           "local": 1,
           "std": 1.5
@@ -10901,8 +9834,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 1.5,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -10922,7 +9855,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -10931,10 +9864,11 @@
       },
       "ottBenefits": {
         "services": [
+          "Vi Movies & TV",
           "Zee5",
           "Sony LIV"
         ],
-        "details": "•Unlimited 5G Data | •unlimited calls | •SonyLIV, ZEE5 & 17 more OTTs included",
+        "details": "•unlimited 5G data | •SonyLIV,ZEE5 + 17 OTTs on TV & Mob | •watch with Vi Movies & TV App",
         "validityDays": 180
       },
       "entertainment": null,
@@ -10998,7 +9932,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11011,7 +9945,7 @@
           "Zee5",
           "Sony LIV"
         ],
-        "details": "•Full Day Unlimited Data | •Unlimited Calls | •SonyLIV, ZEE5 & 17 more OTTs included",
+        "details": "•unlimited data | •SonyLIV,ZEE5 + 17 OTTs on TV & Mob | •watch with Vi Movies & TV App",
         "validityDays": 180
       },
       "entertainment": null,
@@ -11062,7 +9996,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11118,7 +10052,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11171,7 +10105,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11210,8 +10144,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -11231,7 +10165,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11251,143 +10185,22 @@
     "available_circles": [
       "AP",
       "BH",
-      "KA",
-      "MP",
-      "RJ"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "popular packs",
-      "planName": "STV_3599",
-      "price": 3599,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited calls | •Weekend Data Rollover",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
       "CN",
+      "DL",
       "GJ",
       "HR",
+      "KA",
       "KL",
       "KO",
+      "MH",
+      "MP",
+      "MU",
+      "PB",
+      "RJ",
       "TN",
       "UE",
       "UW",
       "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "popular packs",
-      "planName": "STV_3599",
-      "price": 3599,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel"
-        ],
-        "details": "•Unlimited 5G Data | •12am-12pm Unlimited Data | •Weekend Data Rollover",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "DL",
-      "MH",
-      "MU",
-      "PB"
     ]
   },
   {
@@ -11406,8 +10219,8 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
@@ -11416,17 +10229,18 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11447,9 +10261,22 @@
     "available_circles": [
       "AP",
       "BH",
+      "CN",
+      "DL",
+      "GJ",
+      "HR",
       "KA",
+      "KL",
+      "KO",
+      "MH",
       "MP",
-      "RJ"
+      "MU",
+      "PB",
+      "RJ",
+      "TN",
+      "UE",
+      "UW",
+      "WB"
     ]
   },
   {
@@ -11489,7 +10316,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11528,81 +10355,6 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": true,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD",
-          "roaming"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel",
-          "JioHotstar"
-        ],
-        "details": "•12am-12pm Unlimited Data | •Unlimited calls | •JioHotstar Mobile",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "DL",
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MU",
-      "PB",
-      "TN",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "popular packs",
-      "planName": "STV_3699",
-      "price": 3699,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
         "isPerDay": false,
         "perDayData": null,
         "totalData": null,
@@ -11624,7 +10376,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11650,8 +10402,8 @@
   {
     "plan_details": {
       "category": "unlimited 5G",
-      "planName": "STV_3749",
-      "price": 3749,
+      "planName": "STV_3799",
+      "price": 3799,
       "noServiceValidity": false,
       "validity": {
         "days": 365,
@@ -11663,13 +10415,13 @@
       },
       "data": {
         "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
+        "isPerDay": true,
+        "perDayData": 2.0,
         "totalData": null,
         "postFUPSpeed": null,
         "nightData": null,
         "backupData": null,
-        "weekendRollover": false,
+        "weekendRollover": true,
         "postQuotaTariff": null
       },
       "voice": {
@@ -11684,7 +10436,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11693,69 +10445,8 @@
       },
       "ottBenefits": {
         "services": [
-          "IR travel"
-        ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "AP",
-      "BH",
-      "DL",
-      "KA",
-      "MP",
-      "RJ"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_3799",
-      "price": 3799,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel"
+          "IR travel",
+          "Amazon Prime"
         ],
         "details": "•Unlimited 5G Data | •1 year of Prime Video mobile | •weekend data rollover",
         "validityDays": 365
@@ -11808,7 +10499,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11872,7 +10563,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11882,8 +10573,8 @@
       "ottBenefits": {
         "services": [
           "IR travel",
-          "Amazon Prime Lite",
-          "Amazon Prime"
+          "Amazon Prime",
+          "Amazon Prime Lite"
         ],
         "details": "•12am-12pm Unlimited Data | •Unlimited calls | •Amazon Prime Lite Subscription",
         "validityDays": 365
@@ -11944,7 +10635,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -11970,8 +10661,8 @@
   {
     "plan_details": {
       "category": "unlimited 5G",
-      "planName": "STV_3900",
-      "price": 3900,
+      "planName": "STV_3999",
+      "price": 3999,
       "noServiceValidity": false,
       "validity": {
         "days": 365,
@@ -12004,7 +10695,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -12015,67 +10706,7 @@
         "services": [
           "IR travel"
         ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "CN",
-      "TN"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_3999",
-      "price": 3999,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": true,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel",
-          "JioHotstar",
-          "Amazon Prime"
-        ],
-        "details": "•1 year of JioHotstar mobile | •1 year of Amazon PrimeLite | •weekend data rollover",
+        "details": "•unlimited 5G & 4G data | •unlimited calls",
         "validityDays": 365
       },
       "entertainment": null,
@@ -12128,31 +10759,25 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
           "std": 1.5
         }
       },
-      "ottBenefits": {
-        "services": [
-          "Amazon Prime",
-          "JioHotstar"
-        ],
-        "details": "•Full Day Unlimited Data | •1 year of JioHotstar mobile | •1 year of Amazon PrimeLite",
-        "validityDays": 365
-      },
+      "ottBenefits": null,
       "entertainment": null,
       "fiveG": false
     },
@@ -12188,17 +10813,18 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -12207,11 +10833,9 @@
       },
       "ottBenefits": {
         "services": [
-          "IR travel",
-          "Amazon Prime",
-          "JioHotstar"
+          "IR travel"
         ],
-        "details": "•Full Day Unlimited Data | •1 year of JioHotstar mobile | •1 year of Amazon PrimeLite",
+        "details": "•unlimited data | •unlimited calls",
         "validityDays": 365
       },
       "entertainment": null,
@@ -12225,8 +10849,8 @@
   {
     "plan_details": {
       "category": "unlimited 5G",
-      "planName": "STV_4099",
-      "price": 4099,
+      "planName": "STV_4999",
+      "price": 4999,
       "noServiceValidity": false,
       "validity": {
         "days": 365,
@@ -12259,73 +10883,7 @@
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel"
-        ],
-        "details": "•Unlimited 5G & 4G Data | •Unlimited Calls",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
-      "GJ",
-      "HR",
-      "KL",
-      "KO",
-      "MH",
-      "MU",
-      "PB",
-      "UE",
-      "UW",
-      "WB"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_4999",
-      "price": 4999,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -12335,12 +10893,12 @@
       "ottBenefits": {
         "services": [
           "IR travel",
+          "Amazon Prime",
+          "Vi Movies & TV",
           "JioHotstar",
-          "Sony LIV",
-          "Amazon Prime Lite",
-          "Amazon Prime"
+          "Amazon Prime Lite"
         ],
-        "details": "•Unlimited 5G Data | •SonyLIV, JioHotstar & 18 more OTTs included | •Amazon Prime Lite Subscription",
+        "details": "•unlimited 5G & 4G data | •includes Amazon Prime Lite | •20 OTTs with Vi Movies & TV App",
         "validityDays": 365
       },
       "entertainment": null,
@@ -12349,145 +10907,18 @@
     "available_circles": [
       "AP",
       "BH",
-      "KA",
-      "MP",
-      "RJ"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "nonstop hero",
-      "planName": "STV_4999",
-      "price": 4999,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": false,
-        "perDayData": null,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": null,
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "Vi Movies & TV",
-          "Amazon Prime",
-          "JioHotstar",
-          "Sony LIV",
-          "Amazon Prime Lite"
-        ],
-        "details": "•Full Day Unlimited Data | •SonyLIV, JioHotstar & 18 more OTTs included | •Amazon Prime Lite Subscription",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": false
-    },
-    "available_circles": [
-      "AS",
-      "JK",
-      "NE"
-    ]
-  },
-  {
-    "plan_details": {
-      "category": "unlimited 5G",
-      "planName": "STV_4999",
-      "price": 4999,
-      "noServiceValidity": false,
-      "validity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "freebiesValidity": {
-        "days": 365,
-        "unit": "Calendar Day(s)"
-      },
-      "data": {
-        "isUnlimited": true,
-        "isPerDay": true,
-        "perDayData": 2.0,
-        "totalData": null,
-        "postFUPSpeed": null,
-        "nightData": {
-          "amount": null,
-          "startTime": "00:00",
-          "endTime": "12:00"
-        },
-        "backupData": null,
-        "weekendRollover": false,
-        "postQuotaTariff": null
-      },
-      "voice": {
-        "isUnlimited": false,
-        "minutes": null,
-        "coverage": [
-          "local",
-          "STD"
-        ],
-        "tariff": null,
-        "nightCalling": null
-      },
-      "sms": {
-        "perDay": null,
-        "total": null,
-        "charges": {
-          "local": 1,
-          "std": 1.5
-        }
-      },
-      "ottBenefits": {
-        "services": [
-          "IR travel",
-          "JioHotstar",
-          "Sony LIV",
-          "Amazon Prime Lite",
-          "Amazon Prime"
-        ],
-        "details": "•12am-12pm Unlimited Data | •SonyLIV, JioHotstar & 18 more OTTs included | •Amazon Prime Lite Subscription",
-        "validityDays": 365
-      },
-      "entertainment": null,
-      "fiveG": true
-    },
-    "available_circles": [
       "CN",
       "DL",
       "GJ",
       "HR",
+      "KA",
       "KL",
       "KO",
       "MH",
+      "MP",
       "MU",
       "PB",
+      "RJ",
       "TN",
       "UE",
       "UW",
@@ -12520,17 +10951,81 @@
         "postQuotaTariff": null
       },
       "voice": {
-        "isUnlimited": false,
+        "isUnlimited": true,
         "minutes": null,
         "coverage": [
           "local",
-          "STD"
+          "STD",
+          "roaming"
         ],
         "tariff": null,
         "nightCalling": null
       },
       "sms": {
-        "perDay": null,
+        "perDay": 100,
+        "total": null,
+        "charges": {
+          "local": 1,
+          "std": 1.5
+        }
+      },
+      "ottBenefits": {
+        "services": [
+          "Amazon Prime",
+          "Vi Movies & TV",
+          "JioHotstar",
+          "Amazon Prime Lite"
+        ],
+        "details": "•unlimited data | •includes Amazon Prime Lite | •20 OTTs with Vi Movies & TV App",
+        "validityDays": 365
+      },
+      "entertainment": null,
+      "fiveG": false
+    },
+    "available_circles": [
+      "AS",
+      "JK",
+      "NE"
+    ]
+  },
+  {
+    "plan_details": {
+      "category": "nonstop hero",
+      "planName": "STV_4999",
+      "price": 4999,
+      "noServiceValidity": false,
+      "validity": {
+        "days": 365,
+        "unit": "Calendar Day(s)"
+      },
+      "freebiesValidity": {
+        "days": 365,
+        "unit": "Calendar Day(s)"
+      },
+      "data": {
+        "isUnlimited": true,
+        "isPerDay": false,
+        "perDayData": null,
+        "totalData": null,
+        "postFUPSpeed": null,
+        "nightData": null,
+        "backupData": null,
+        "weekendRollover": false,
+        "postQuotaTariff": null
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": [
+          "local",
+          "STD",
+          "roaming"
+        ],
+        "tariff": null,
+        "nightCalling": null
+      },
+      "sms": {
+        "perDay": 100,
         "total": null,
         "charges": {
           "local": 1,
@@ -12540,13 +11035,12 @@
       "ottBenefits": {
         "services": [
           "IR travel",
+          "Amazon Prime",
           "Vi Movies & TV",
           "JioHotstar",
-          "Sony LIV",
-          "Amazon Prime Lite",
-          "Amazon Prime"
+          "Amazon Prime Lite"
         ],
-        "details": "•Full Day Unlimited Data | •SonyLIV, JioHotstar & 18 more OTTs included | •Amazon Prime Lite Subscription",
+        "details": "•unlimited data | •includes Amazon Prime Lite | •20 OTTs with Vi Movies & TV App",
         "validityDays": 365
       },
       "entertainment": null,

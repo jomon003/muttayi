@@ -440,7 +440,8 @@ Object containing SMS benefits:
 - **Description:** Total SMS for entire validity
 - **Examples:**
   - `null` - Uses daily quota
-  - Numeric - Total count
+  - Numeric - Total count (e.g. `300`, `900`, `3600` on voice-only / long-validity packs)
+- **2026-12:** SMS is filled from the pack's details ("100 SMS/Day" → `perDay`, "300 SMS" → `total`, "No Outgoing SMS" → both `null`). Before 2026-12 both fields were always `null`.
 
 #### `sms.charges`
 Object specifying SMS charges:
