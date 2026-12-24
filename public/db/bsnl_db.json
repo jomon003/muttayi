@@ -2807,7 +2807,6 @@
       "HP",
       "HR",
       "JH",
-      "JK",
       "KA",
       "KL",
       "KO",
@@ -2830,6 +2829,50 @@
       "UK",
       "UW",
       "WB"
+    ]
+  },
+  {
+    "plan_details": {
+      "planName": "STV-439",
+      "price": 439,
+      "validity": {
+        "days": 90,
+        "unit": "days",
+        "isCalendarMonth": false
+      },
+      "data": {
+        "isUnlimited": false,
+        "dailyLimit": null,
+        "totalLimit": null,
+        "postFUPSpeed": 40,
+        "hasSpeedReduction": false
+      },
+      "voice": {
+        "isUnlimited": true,
+        "minutes": null,
+        "coverage": {
+          "local": true,
+          "std": true,
+          "roaming": true,
+          "mtnlIncluded": true
+        }
+      },
+      "sms": {
+        "dailyLimit": null,
+        "totalLimit": 300
+      },
+      "specialConditions": {
+        "isGP2": false,
+        "isJK20": false,
+        "isCUGPolice": false
+      },
+      "freebiesValidity": {
+        "days": 90,
+        "isSameAsPlanValidity": true
+      }
+    },
+    "available_circles": [
+      "JK"
     ]
   },
   {
